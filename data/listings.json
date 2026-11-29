@@ -510,7 +510,7 @@
     "first_seen": "2026-11-04T20:51:05.533083Z",
     "id": "eightfold:eaton:687239705382",
     "is_remote": false,
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "locations": [
       "Pune, Maharashtra, IND, 411014"
     ],
@@ -652,7 +652,7 @@
     "first_seen": "2026-11-27T08:14:42.486484Z",
     "id": "eightfold:eaton:687240496341",
     "is_remote": false,
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "locations": [
       "Pune, Maharashtra, IND, 411014"
     ],
@@ -674,7 +674,7 @@
     "first_seen": "2026-11-27T08:14:42.486484Z",
     "id": "eightfold:eaton:687240496622",
     "is_remote": false,
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "locations": [
       "Pune, Maharashtra, IND, 411014"
     ],
@@ -734,7 +734,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556917519",
     "is_remote": false,
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -764,7 +764,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556978896",
     "is_remote": false,
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -824,7 +824,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393557043380",
     "is_remote": false,
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -887,7 +887,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:qualcomm:446719784824",
     "is_remote": false,
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "locations": [
       "Bangalore, India",
       "Hyderabad, Telangāna, India"
@@ -1285,7 +1285,7 @@
     "first_seen": "2026-11-03T06:10:41.248990Z",
     "id": "lever:hevo-data:993a3ed3-3014-432f-b0f4-28d300d58d9a",
     "is_remote": false,
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "locations": [
       "Bangalore, India"
     ],
@@ -1445,7 +1445,7 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "oracle_hcm",
     "status": "open",
@@ -4679,7 +4679,7 @@
     "first_seen": "2026-11-04T20:51:05.533083Z",
     "id": "workday:ge-healthcare:R4043882-1",
     "is_remote": false,
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "locations": [
       "IND19-01-Bengaluru-EPIP 122 (Phase II)"
     ],
@@ -4919,7 +4919,7 @@
     "first_seen": "2026-11-04T20:51:05.533083Z",
     "id": "workday:ge-vernova:R5027950-2",
     "is_remote": false,
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "locations": [
       "Chennai"
     ],
@@ -4941,7 +4941,7 @@
     "first_seen": "2026-11-25T14:52:43.603393Z",
     "id": "workday:ge-vernova:R5049954-1",
     "is_remote": false,
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "locations": [
       "Hyderabad",
       "Bengaluru"
@@ -4964,7 +4964,7 @@
     "first_seen": "2026-11-25T14:52:43.603393Z",
     "id": "workday:ge-vernova:R5050069-1",
     "is_remote": false,
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "locations": [
       "Hyderabad",
       "Bengaluru"
@@ -4987,7 +4987,7 @@
     "first_seen": "2026-11-25T14:52:43.603393Z",
     "id": "workday:ge-vernova:R5053778-1",
     "is_remote": false,
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "locations": [
       "Bengaluru"
     ],
@@ -5009,7 +5009,7 @@
     "first_seen": "2026-11-25T14:52:43.603393Z",
     "id": "workday:ge-vernova:R5054938-1",
     "is_remote": false,
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "locations": [
       "Bengaluru"
     ],
@@ -5031,7 +5031,7 @@
     "first_seen": "2026-11-25T14:52:43.603393Z",
     "id": "workday:ge-vernova:R5055951-1",
     "is_remote": false,
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "locations": [
       "Hyderabad"
     ],
@@ -5053,7 +5053,7 @@
     "first_seen": "2026-11-25T14:52:43.603393Z",
     "id": "workday:ge-vernova:R5057073-1",
     "is_remote": false,
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "locations": [
       "Hyderabad"
     ],
@@ -5075,7 +5075,7 @@
     "first_seen": "2026-11-27T08:14:42.486484Z",
     "id": "workday:ge-vernova:R5058608-1",
     "is_remote": false,
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "locations": [
       "Hyderabad"
     ],
@@ -5097,7 +5097,7 @@
     "first_seen": "2026-11-25T14:52:43.603393Z",
     "id": "workday:ge-vernova:R5058927-1",
     "is_remote": false,
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "locations": [
       "Hyderabad"
     ],
@@ -5160,7 +5160,7 @@
     "first_seen": "2026-11-12T06:10:43.589728Z",
     "id": "workday:hpe:1191423",
     "is_remote": false,
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "locations": [
       "Bengaluru, Karnātaka, India"
     ],
@@ -5190,7 +5190,7 @@
     "first_seen": "2026-11-04T20:51:05.533083Z",
     "id": "workday:hpe:1211843-2",
     "is_remote": false,
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "locations": [
       "Bengaluru, Karnātaka, India"
     ],
@@ -5250,7 +5250,7 @@
     "first_seen": "2026-11-05T10:31:00.799496Z",
     "id": "workday:hpe:1215487-1",
     "is_remote": false,
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-11-29",
     "locations": [
       "Bengaluru, Karnātaka, India"
     ],
@@ -5643,7 +5643,7 @@
       "Colombo, Sri Lanka",
       "IND-Bangalore-A, RMZ Infinity"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
