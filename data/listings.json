@@ -32,7 +32,7 @@
     "first_seen": "2026-11-24T11:43:29.050147Z",
     "id": "custom:amazon:10443572",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Chennai, Tamil Nadu, India"
     ],
@@ -98,7 +98,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:google:109375266236572358",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Bengaluru, Karnataka, India",
       "Hyderabad, Telangana, India"
@@ -121,7 +121,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:google:109976286780105414",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Bengaluru, Karnataka, India",
       "Hyderabad, Telangana, India",
@@ -211,7 +211,7 @@
     "first_seen": "2026-11-05T06:40:40.713522Z",
     "id": "custom:juspay:B-I01",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Bangalore"
     ],
@@ -233,7 +233,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:DEV-BE02",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Bangalore"
     ],
@@ -255,7 +255,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:DEV-BE04",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Mumbai"
     ],
@@ -277,7 +277,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:PDE01",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Bangalore"
     ],
@@ -299,7 +299,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:PSE02",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Bangalore"
     ],
@@ -321,7 +321,7 @@
     "first_seen": "2026-11-17T13:20:43.066677Z",
     "id": "custom:juspay:QE05",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Bangalore"
     ],
@@ -1002,7 +1002,7 @@
     "first_seen": "2026-10-27T07:36:29.514766Z",
     "id": "greenhouse:rubrik:8166514",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Bangalore"
     ],
@@ -1056,7 +1056,7 @@
     "first_seen": "2026-11-03T04:40:40.226192Z",
     "id": "greenhouse:rubrik:8166537",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Bangalore"
     ],
@@ -1118,7 +1118,7 @@
     "first_seen": "2026-11-04T07:40:46.618761Z",
     "id": "greenhouse:rubrik:8345283",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Bangalore"
     ],
@@ -1140,7 +1140,7 @@
     "first_seen": "2026-11-26T15:41:22.175421Z",
     "id": "greenhouse:rubrik:8413157",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Bangalore"
     ],
@@ -1329,7 +1329,7 @@
     "first_seen": "2026-11-24T11:43:29.050147Z",
     "id": "lever:paytm:c8886602-f1b7-4c08-b181-f4d36b2d0e80",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Noida, Uttar Pradesh"
     ],
@@ -1355,7 +1355,7 @@
     "locations": [
       "Bangalore - WF"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "lever",
     "status": "open",
@@ -1441,7 +1441,7 @@
     "first_seen": "2026-11-04T13:01:16.346216Z",
     "id": "oracle_hcm:american-express:26016056",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Gurugram, HR, India"
     ],
@@ -1583,7 +1583,7 @@
     "first_seen": "2026-11-30T12:25:42.053905Z",
     "id": "oracle_hcm:american-express:26017162",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Gurugram, HR, India"
     ],
@@ -1680,7 +1680,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "phenom:adobe:R173016",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Bangalore, Karnātaka, India"
     ],
@@ -1724,7 +1724,7 @@
     "first_seen": "2026-11-26T15:41:22.175421Z",
     "id": "workday:airbus:JR10447974",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Bangalore Area"
     ],
@@ -1844,7 +1844,7 @@
     "first_seen": "2026-11-04T22:01:13.786203Z",
     "id": "workday:airbus:JR10449142",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Bangalore Area"
     ],
@@ -2054,7 +2054,7 @@
     "first_seen": "2026-11-16T13:40:43.079388Z",
     "id": "workday:airbus:JR10449517",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Bangalore Area"
     ],
@@ -2166,7 +2166,7 @@
     "first_seen": "2026-11-26T15:41:22.175421Z",
     "id": "workday:airbus:JR10449608",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Bangalore Area"
     ],
@@ -2188,7 +2188,7 @@
     "first_seen": "2026-11-26T15:41:22.175421Z",
     "id": "workday:airbus:JR10449628",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Bangalore Area"
     ],
@@ -2240,7 +2240,7 @@
     "first_seen": "2026-11-26T15:41:22.175421Z",
     "id": "workday:airbus:JR10454573",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Bangalore Area"
     ],
@@ -4394,7 +4394,7 @@
     "first_seen": "2026-11-30T12:25:42.053905Z",
     "id": "workday:deutsche-bank:R0455625",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Pune - Business Bay"
     ],
@@ -4420,7 +4420,7 @@
     "locations": [
       "Pune - Business Bay"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -4442,7 +4442,7 @@
     "locations": [
       "Pune - Business Bay"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -4464,7 +4464,7 @@
     "locations": [
       "Pune - Business Bay"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -4508,7 +4508,7 @@
     "locations": [
       "Pune - Business Bay"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -4526,7 +4526,7 @@
     "first_seen": "2026-11-30T12:25:42.053905Z",
     "id": "workday:deutsche-bank:R0456849",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Mumbai, Nirlon Knowledge Park"
     ],
@@ -4548,7 +4548,7 @@
     "first_seen": "2026-11-30T12:25:42.053905Z",
     "id": "workday:deutsche-bank:R0457628",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Mumbai, Nirlon Knowledge Park"
     ],
@@ -4570,7 +4570,7 @@
     "first_seen": "2026-11-30T12:25:42.053905Z",
     "id": "workday:deutsche-bank:R0457629",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Mumbai, Nirlon Knowledge Park"
     ],
@@ -4592,7 +4592,7 @@
     "first_seen": "2026-11-30T12:25:42.053905Z",
     "id": "workday:deutsche-bank:R0457630",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Mumbai, Nirlon Knowledge Park"
     ],
@@ -4614,7 +4614,7 @@
     "first_seen": "2026-11-30T12:25:42.053905Z",
     "id": "workday:deutsche-bank:R0457631",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Mumbai, Nirlon Knowledge Park"
     ],
@@ -4636,7 +4636,7 @@
     "first_seen": "2026-11-30T12:25:42.053905Z",
     "id": "workday:deutsche-bank:R0457633",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Mumbai, Nirlon Knowledge Park"
     ],
@@ -5325,7 +5325,7 @@
     "first_seen": "2026-11-12T06:01:08.649406Z",
     "id": "workday:hp:3169164-1",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Bengaluru, Karnataka, India",
       "Chennai, Tamil Nadu, India",
@@ -5658,7 +5658,7 @@
     "first_seen": "2026-11-30T12:25:42.053905Z",
     "id": "workday:johnson-controls:WD30286301",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Pune-Maharashtra-India"
     ],
@@ -5680,7 +5680,7 @@
     "first_seen": "2026-11-30T12:25:42.053905Z",
     "id": "workday:johnson-controls:WD30286302-1",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Pune-Maharashtra-India"
     ],
@@ -5802,6 +5802,50 @@
     "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Bengaluru-Karnataka-India/IT-Intern_WD30286321"
   },
   {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Johnson Controls",
+    "company_slug": "johnson-controls",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "WD30286369",
+    "first_seen": "2026-12-01T03:03:24.594090Z",
+    "id": "workday:johnson-controls:WD30286369",
+    "is_remote": false,
+    "last_seen": "2026-12-01",
+    "locations": [
+      "Pune-Maharashtra-India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "IT Intern",
+    "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/IT-Intern_WD30286369"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Johnson Controls",
+    "company_slug": "johnson-controls",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "WD30286370",
+    "first_seen": "2026-12-01T03:03:24.594090Z",
+    "id": "workday:johnson-controls:WD30286370",
+    "is_remote": false,
+    "last_seen": "2026-12-01",
+    "locations": [
+      "Pune-Maharashtra-India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "IT Intern",
+    "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Pune-Maharashtra-India/IT-Intern_WD30286370"
+  },
+  {
     "category": "other",
     "closed_at": "2026-11-09T19:10:44.552415Z",
     "company": "LSEG",
@@ -5911,7 +5955,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604253",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Hyderabad"
     ],
@@ -5941,7 +5985,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604254",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Hyderabad"
     ],
@@ -5971,7 +6015,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604255",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Hyderabad"
     ],
@@ -6001,7 +6045,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604256",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Hyderabad"
     ],
@@ -6031,7 +6075,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604257",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Hyderabad"
     ],
@@ -6092,7 +6136,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "workday:nvidia:JR2024423",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "India, Bengaluru"
     ],
@@ -6502,7 +6546,7 @@
     "first_seen": "2026-11-30T12:25:42.053905Z",
     "id": "workday:sp-global:332665-1",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Mumbai, Maharastra"
     ],
@@ -6524,7 +6568,7 @@
     "first_seen": "2026-11-30T12:25:42.053905Z",
     "id": "workday:sp-global:332682-1",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Mumbai, Maharastra"
     ],
@@ -6614,7 +6658,7 @@
     "first_seen": "2026-11-17T13:01:28.310708Z",
     "id": "workday:sp-global:332888-1",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Gurugram, Haryana"
     ],
@@ -6636,7 +6680,7 @@
     "first_seen": "2026-11-28T09:23:28.627430Z",
     "id": "workday:sp-global:333054-1",
     "is_remote": false,
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "locations": [
       "Ahmedabad, Gujarat"
     ],
@@ -6824,7 +6868,7 @@
   },
   {
     "category": "swe",
-    "closed_at": "2026-11-21T22:28:39.417214Z",
+    "closed_at": null,
     "company": "Zebra Technologies",
     "company_slug": "zebra-technologies",
     "date_posted": null,
@@ -6841,14 +6885,14 @@
     "first_seen": "2026-11-18T06:20:45.037459Z",
     "id": "workday:zebra-technologies:JR103480",
     "is_remote": false,
-    "last_seen": "2026-11-20",
+    "last_seen": "2026-12-01",
     "locations": [
       "Bengaluru, India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
     "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103480"
   },
