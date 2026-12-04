@@ -734,7 +734,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556917519",
     "is_remote": false,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-04",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -764,7 +764,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556978896",
     "is_remote": false,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-04",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -824,7 +824,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393557043380",
     "is_remote": false,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-04",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -887,7 +887,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:qualcomm:446719784824",
     "is_remote": false,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-04",
     "locations": [
       "Bangalore, India",
       "Hyderabad, Telangāna, India"
@@ -1445,7 +1445,7 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "oracle_hcm",
     "status": "open",
@@ -6334,7 +6334,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "workday:nvidia:JR2024423",
     "is_remote": false,
-    "last_seen": "2026-12-02",
+    "last_seen": "2026-12-04",
     "locations": [
       "India, Bengaluru"
     ],
@@ -7088,7 +7088,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-04T18:27:47.574431Z",
     "company": "Zebra Technologies",
     "company_slug": "zebra-technologies",
     "date_posted": null,
@@ -7109,10 +7109,10 @@
     "locations": [
       "Bengaluru, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
     "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103480"
   },
