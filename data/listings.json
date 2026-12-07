@@ -5509,7 +5509,7 @@
     "closed_at": null,
     "company": "HP",
     "company_slug": "hp",
-    "date_posted": "2026-11-26",
+    "date_posted": "2026-12-03",
     "enrichment": {
       "degree": null,
       "duration_months": null,
@@ -5523,7 +5523,7 @@
     "first_seen": "2026-11-12T06:01:08.649406Z",
     "id": "workday:hp:3169164-1",
     "is_remote": false,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-07",
     "locations": [
       "Bengaluru, Karnataka, India",
       "Chennai, Tamil Nadu, India",
@@ -6153,7 +6153,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604253",
     "is_remote": false,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-07",
     "locations": [
       "Hyderabad"
     ],
@@ -6183,7 +6183,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604254",
     "is_remote": false,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-07",
     "locations": [
       "Hyderabad"
     ],
@@ -6213,7 +6213,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604255",
     "is_remote": false,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-07",
     "locations": [
       "Hyderabad"
     ],
@@ -6243,7 +6243,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604256",
     "is_remote": false,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-07",
     "locations": [
       "Hyderabad"
     ],
@@ -6273,7 +6273,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604257",
     "is_remote": false,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-07",
     "locations": [
       "Hyderabad"
     ],
@@ -8685,7 +8685,7 @@
     "locations": [
       "Bengaluru, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -8707,7 +8707,7 @@
     "locations": [
       "Bengaluru, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
