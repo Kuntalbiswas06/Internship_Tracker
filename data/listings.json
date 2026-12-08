@@ -2474,6 +2474,50 @@
     "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Bangalore-Karnataka/Apprentice_JR-213466"
   },
   {
+    "category": "other",
+    "closed_at": null,
+    "company": "Baxter",
+    "company_slug": "baxter",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "JR-214634",
+    "first_seen": "2026-12-08T16:00:16.723192Z",
+    "id": "workday:baxter:JR-214634",
+    "is_remote": false,
+    "last_seen": "2026-12-08",
+    "locations": [
+      "Bangalore, Karnataka"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "Apprentice Trainee",
+    "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Bangalore-Karnataka/Apprentice-Trainee_JR-214634"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Cadence",
+    "company_slug": "cadence",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "R56629",
+    "first_seen": "2026-12-08T16:00:16.723192Z",
+    "id": "workday:cadence:R56629",
+    "is_remote": false,
+    "last_seen": "2026-12-08",
+    "locations": [
+      "BANGALORE"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "Intern-CST",
+    "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/BANGALORE/Intern-CST_R56629"
+  },
+  {
     "category": "swe",
     "closed_at": "2026-11-13T13:10:46.626533Z",
     "company": "Capital One",
@@ -6153,7 +6197,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604253",
     "is_remote": false,
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "locations": [
       "Hyderabad"
     ],
@@ -6183,7 +6227,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604254",
     "is_remote": false,
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "locations": [
       "Hyderabad"
     ],
@@ -6213,7 +6257,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604255",
     "is_remote": false,
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "locations": [
       "Hyderabad"
     ],
@@ -6243,7 +6287,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604256",
     "is_remote": false,
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "locations": [
       "Hyderabad"
     ],
@@ -6273,7 +6317,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604257",
     "is_remote": false,
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "locations": [
       "Hyderabad"
     ],
@@ -6334,7 +6378,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "workday:nvidia:JR2024423",
     "is_remote": false,
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "locations": [
       "India, Bengaluru"
     ],
@@ -8671,8 +8715,74 @@
     "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR103864"
   },
   {
-    "category": "swe",
+    "category": "other",
     "closed_at": null,
+    "company": "Zebra Technologies",
+    "company_slug": "zebra-technologies",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "JR103892",
+    "first_seen": "2026-12-08T16:00:16.723192Z",
+    "id": "workday:zebra-technologies:JR103892",
+    "is_remote": false,
+    "last_seen": "2026-12-08",
+    "locations": [
+      "Pune, India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "Intern II-1",
+    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Pune-India/Intern-II-1_JR103892"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Zebra Technologies",
+    "company_slug": "zebra-technologies",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "JR103893",
+    "first_seen": "2026-12-08T16:00:16.723192Z",
+    "id": "workday:zebra-technologies:JR103893",
+    "is_remote": false,
+    "last_seen": "2026-12-08",
+    "locations": [
+      "Pune, India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "Intern II",
+    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Pune-India/Intern-II-6_JR103893"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Zebra Technologies",
+    "company_slug": "zebra-technologies",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "JR103894",
+    "first_seen": "2026-12-08T16:00:16.723192Z",
+    "id": "workday:zebra-technologies:JR103894",
+    "is_remote": false,
+    "last_seen": "2026-12-08",
+    "locations": [
+      "Pune, India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "Intern II",
+    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Pune-India/Intern-II_JR103894"
+  },
+  {
+    "category": "swe",
+    "closed_at": "2026-12-08T16:00:16.723192Z",
     "company": "Zebra Technologies",
     "company_slug": "zebra-technologies",
     "date_posted": null,
@@ -8685,16 +8795,16 @@
     "locations": [
       "Bengaluru, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
     "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR104100-1"
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-08T16:00:16.723192Z",
     "company": "Zebra Technologies",
     "company_slug": "zebra-technologies",
     "date_posted": null,
@@ -8707,11 +8817,33 @@
     "locations": [
       "Bengaluru, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
+    "notified": false,
+    "source": "workday",
+    "status": "closed",
+    "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
+    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR104101"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Zebra Technologies",
+    "company_slug": "zebra-technologies",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "JR104331",
+    "first_seen": "2026-12-08T16:00:16.723192Z",
+    "id": "workday:zebra-technologies:JR104331",
+    "is_remote": false,
+    "last_seen": "2026-12-08",
+    "locations": [
+      "Bengaluru, India"
+    ],
+    "missed_runs": 0,
     "notified": false,
     "source": "workday",
     "status": "open",
     "title": "2027 (6 Month) Internship - (Bengaluru) Software Engineering",
-    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR104101"
+    "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/XMLNAME-2027--6-Month--Internship----Bengaluru--Software-Engineering_JR104331"
   }
 ]
