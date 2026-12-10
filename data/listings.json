@@ -135,6 +135,28 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/109976286780105414"
   },
   {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Google",
+    "company_slug": "google",
+    "date_posted": "2026-12-10",
+    "enrichment": null,
+    "external_id": "139460656104383174",
+    "first_seen": "2026-12-10T20:20:33.961173Z",
+    "id": "custom:google:139460656104383174",
+    "is_remote": false,
+    "last_seen": "2026-12-10",
+    "locations": [
+      "Bengaluru, Karnataka, India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "custom",
+    "status": "open",
+    "title": "Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English)",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/139460656104383174"
+  },
+  {
     "category": "product",
     "closed_at": "2026-11-04T17:56:47.793308Z",
     "company": "Google",
@@ -331,6 +353,50 @@
     "status": "open",
     "title": "Quality Engineer Intern",
     "url": "https://joinus.juspay.in/?jobId=QE05"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Quadeye",
+    "company_slug": "quadeye",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "10",
+    "first_seen": "2026-12-10T20:20:33.961173Z",
+    "id": "custom:quadeye:10",
+    "is_remote": false,
+    "last_seen": "2026-12-10",
+    "locations": [
+      "Gurgaon"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "custom",
+    "status": "open",
+    "title": "2027 Intern - Software Developer (Product)",
+    "url": "https://quadeye.zohorecruit.in/jobs/Careers/10"
+  },
+  {
+    "category": "quant",
+    "closed_at": null,
+    "company": "Quadeye",
+    "company_slug": "quadeye",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "12",
+    "first_seen": "2026-12-10T20:20:33.961173Z",
+    "id": "custom:quadeye:12",
+    "is_remote": false,
+    "last_seen": "2026-12-10",
+    "locations": [
+      "Gurgaon"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "custom",
+    "status": "open",
+    "title": "2027 Intern - Quant Researcher",
+    "url": "https://quadeye.zohorecruit.in/jobs/Careers/12"
   },
   {
     "category": "quant",
@@ -734,7 +800,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556917519",
     "is_remote": false,
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-10",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -764,7 +830,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556978896",
     "is_remote": false,
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-10",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -824,7 +890,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393557043380",
     "is_remote": false,
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-10",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -834,6 +900,28 @@
     "status": "open",
     "title": "Security Research INTERN",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557043380"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Microsoft",
+    "company_slug": "microsoft",
+    "date_posted": "2026-12-08",
+    "enrichment": null,
+    "external_id": "1970393557114754",
+    "first_seen": "2026-12-10T20:20:33.961173Z",
+    "id": "eightfold:microsoft:1970393557114754",
+    "is_remote": false,
+    "last_seen": "2026-12-10",
+    "locations": [
+      "India, Multiple Locations, Multiple Locations"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "eightfold",
+    "status": "open",
+    "title": "AV Producer INTERN",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114754"
   },
   {
     "category": "swe",
@@ -887,7 +975,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:qualcomm:446719784824",
     "is_remote": false,
-    "last_seen": "2026-12-06",
+    "last_seen": "2026-12-10",
     "locations": [
       "Bangalore, India",
       "Hyderabad, Telangāna, India"
@@ -901,10 +989,10 @@
   },
   {
     "category": "swe",
-    "closed_at": "2026-11-10T05:20:41.419950Z",
+    "closed_at": null,
     "company": "Qualcomm",
     "company_slug": "qualcomm",
-    "date_posted": "2026-09-15",
+    "date_posted": "2026-12-10",
     "enrichment": {
       "degree": "Masters, Bachelors: Computer Science Engineering, Communication Engineering, ECE",
       "duration_months": null,
@@ -918,14 +1006,14 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:qualcomm:446719785836",
     "is_remote": false,
-    "last_seen": "2026-11-10",
+    "last_seen": "2026-12-10",
     "locations": [
       "Hyderabad, Telangāna, India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "eightfold",
-    "status": "closed",
+    "status": "open",
     "title": "Interim Engineering Intern_2027_SW",
     "url": "https://careers.qualcomm.com/careers/job/446719785836"
   },
@@ -1355,7 +1443,7 @@
     "locations": [
       "Noida, Uttar Pradesh"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "lever",
     "status": "open",
@@ -1596,7 +1684,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-10T20:20:33.961173Z",
     "company": "American Express",
     "company_slug": "american-express",
     "date_posted": "2026-12-01",
@@ -1609,16 +1697,16 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "oracle_hcm",
-    "status": "open",
+    "status": "closed",
     "title": "Apprentice",
     "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017105"
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-10T20:20:33.961173Z",
     "company": "American Express",
     "company_slug": "american-express",
     "date_posted": "2026-12-01",
@@ -1631,10 +1719,10 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "oracle_hcm",
-    "status": "open",
+    "status": "closed",
     "title": "Apprentice",
     "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017107"
   },
@@ -1653,7 +1741,7 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "oracle_hcm",
     "status": "open",
@@ -1662,7 +1750,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-10T20:20:33.961173Z",
     "company": "American Express",
     "company_slug": "american-express",
     "date_posted": "2026-12-01",
@@ -1675,10 +1763,10 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "oracle_hcm",
-    "status": "open",
+    "status": "closed",
     "title": "Apprentice",
     "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017219"
   },
@@ -1697,7 +1785,7 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "oracle_hcm",
     "status": "open",
@@ -1866,6 +1954,28 @@
     "status": "closed",
     "title": "Adobe Intern FY27",
     "url": "https://careers.adobe.com/us/en/job/R173562"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Adobe",
+    "company_slug": "adobe",
+    "date_posted": "2026-12-10",
+    "enrichment": null,
+    "external_id": "R173956",
+    "first_seen": "2026-12-10T20:20:33.961173Z",
+    "id": "phenom:adobe:R173956",
+    "is_remote": false,
+    "last_seen": "2026-12-10",
+    "locations": [
+      "Bangalore, Karnātaka, India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "phenom",
+    "status": "open",
+    "title": "Apprentice Tech",
+    "url": "https://careers.adobe.com/us/en/job/R173956"
   },
   {
     "category": "other",
@@ -8839,7 +8949,7 @@
     "locations": [
       "Pune, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -8861,7 +8971,7 @@
     "locations": [
       "Pune, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -8883,7 +8993,7 @@
     "locations": [
       "Pune, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -8949,7 +9059,7 @@
     "locations": [
       "Bengaluru, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
