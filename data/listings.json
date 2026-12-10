@@ -98,7 +98,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:google:109375266236572358",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Bengaluru, Karnataka, India",
       "Hyderabad, Telangana, India"
@@ -121,7 +121,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:google:109976286780105414",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Bengaluru, Karnataka, India",
       "Hyderabad, Telangana, India",
@@ -211,7 +211,7 @@
     "first_seen": "2026-11-05T06:40:40.713522Z",
     "id": "custom:juspay:B-I01",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Bangalore"
     ],
@@ -233,7 +233,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:DEV-BE02",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Bangalore"
     ],
@@ -255,7 +255,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:DEV-BE04",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Mumbai"
     ],
@@ -277,7 +277,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:PDE01",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Bangalore"
     ],
@@ -299,7 +299,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:PSE02",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Bangalore"
     ],
@@ -321,7 +321,7 @@
     "first_seen": "2026-11-17T13:20:43.066677Z",
     "id": "custom:juspay:QE05",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Bangalore"
     ],
@@ -1118,7 +1118,7 @@
     "first_seen": "2026-11-04T07:40:46.618761Z",
     "id": "greenhouse:rubrik:8345283",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Bangalore"
     ],
@@ -1140,7 +1140,7 @@
     "first_seen": "2026-11-26T15:41:22.175421Z",
     "id": "greenhouse:rubrik:8413157",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Bangalore"
     ],
@@ -1329,7 +1329,7 @@
     "first_seen": "2026-12-09T13:44:42.715615Z",
     "id": "lever:paytm:c8082bf7-3201-492a-ac9e-dee0d1af7ed7",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Noida, Uttar Pradesh"
     ],
@@ -1351,7 +1351,7 @@
     "first_seen": "2026-11-24T11:43:29.050147Z",
     "id": "lever:paytm:c8886602-f1b7-4c08-b181-f4d36b2d0e80",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Noida, Uttar Pradesh"
     ],
@@ -1609,7 +1609,7 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "oracle_hcm",
     "status": "open",
@@ -1631,7 +1631,7 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "oracle_hcm",
     "status": "open",
@@ -1649,7 +1649,7 @@
     "first_seen": "2026-11-30T12:25:42.053905Z",
     "id": "oracle_hcm:american-express:26017162",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Gurugram, HR, India"
     ],
@@ -1675,7 +1675,7 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "oracle_hcm",
     "status": "open",
@@ -1693,7 +1693,7 @@
     "first_seen": "2026-12-03T18:31:20.881057Z",
     "id": "oracle_hcm:american-express:26017421",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Gurugram, HR, India"
     ],
@@ -1715,7 +1715,7 @@
     "first_seen": "2026-12-03T18:31:20.881057Z",
     "id": "oracle_hcm:american-express:26017437",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Gurugram, HR, India"
     ],
@@ -1737,7 +1737,7 @@
     "first_seen": "2026-12-09T13:44:42.715615Z",
     "id": "oracle_hcm:american-express:26017698",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Gurugram, HR, India"
     ],
@@ -1834,7 +1834,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "phenom:adobe:R173016",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Bangalore, Karnātaka, India"
     ],
@@ -1878,7 +1878,7 @@
     "first_seen": "2026-12-09T13:44:42.715615Z",
     "id": "smartrecruiters:ixigo:744000166162589",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Gurugram, , India"
     ],
@@ -1904,7 +1904,7 @@
     "locations": [
       "Bangalore Area"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -1913,7 +1913,7 @@
   },
   {
     "category": "other",
-    "closed_at": "2026-11-26T15:41:22.175421Z",
+    "closed_at": null,
     "company": "Airbus",
     "company_slug": "airbus",
     "date_posted": null,
@@ -1930,14 +1930,14 @@
     "first_seen": "2026-11-04T21:01:18.095155Z",
     "id": "workday:airbus:JR10448021",
     "is_remote": false,
-    "last_seen": "2026-11-23",
+    "last_seen": "2026-12-10",
     "locations": [
       "New Delhi"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "Internship_ FSTD",
     "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/New-Delhi/Internship--FSTD_JR10448021"
   },
@@ -2024,7 +2024,7 @@
     "locations": [
       "Bangalore Area"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -2230,7 +2230,7 @@
     "first_seen": "2026-11-16T13:40:43.079388Z",
     "id": "workday:airbus:JR10449517",
     "is_remote": false,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-10",
     "locations": [
       "Bangalore Area"
     ],
@@ -2342,7 +2342,7 @@
     "first_seen": "2026-11-26T15:41:22.175421Z",
     "id": "workday:airbus:JR10449608",
     "is_remote": false,
-    "last_seen": "2026-12-01",
+    "last_seen": "2026-12-10",
     "locations": [
       "Bangalore Area"
     ],
@@ -2368,7 +2368,7 @@
     "locations": [
       "Bangalore Area"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -2420,12 +2420,56 @@
     "locations": [
       "Bangalore Area"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
     "title": "Cyber Security Data Intern",
     "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Cyber-Security-Data-Intern_JR10454573"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Airbus",
+    "company_slug": "airbus",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "JR10462015",
+    "first_seen": "2026-12-10T04:42:08.977572Z",
+    "id": "workday:airbus:JR10462015",
+    "is_remote": false,
+    "last_seen": "2026-12-10",
+    "locations": [
+      "Bangalore Area"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "Retrofit Solutions Associate Engineer - Intern",
+    "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Retrofit-Solutions-Associate-Engineer---Intern_JR10462015"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Airbus",
+    "company_slug": "airbus",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "JR10462020",
+    "first_seen": "2026-12-10T04:42:08.977572Z",
+    "id": "workday:airbus:JR10462020",
+    "is_remote": false,
+    "last_seen": "2026-12-10",
+    "locations": [
+      "Bangalore Area"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "Retrofit Solutions Associate Engineer - Intern",
+    "url": "https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Retrofit-Solutions-Associate-Engineer---Intern_JR10462020"
   },
   {
     "category": "hardware",
@@ -8791,7 +8835,7 @@
     "first_seen": "2026-12-08T16:00:16.723192Z",
     "id": "workday:zebra-technologies:JR103892",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Pune, India"
     ],
@@ -8813,7 +8857,7 @@
     "first_seen": "2026-12-08T16:00:16.723192Z",
     "id": "workday:zebra-technologies:JR103893",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Pune, India"
     ],
@@ -8835,7 +8879,7 @@
     "first_seen": "2026-12-08T16:00:16.723192Z",
     "id": "workday:zebra-technologies:JR103894",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Pune, India"
     ],
@@ -8901,7 +8945,7 @@
     "first_seen": "2026-12-08T16:00:16.723192Z",
     "id": "workday:zebra-technologies:JR104331",
     "is_remote": false,
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-10",
     "locations": [
       "Bengaluru, India"
     ],
