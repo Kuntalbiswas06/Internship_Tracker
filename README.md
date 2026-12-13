@@ -1,6 +1,6 @@
 
 <!-- LISTINGS:START -->
-**144 open internships** across 28 companies · Last updated: 2026-12-13 (IST)
+**143 open internships** across 28 companies · Last updated: 2026-12-13 (IST)
 
 ### Software Engineering (29)
 
@@ -80,7 +80,7 @@
 | Airbus<br><sub>Industrial</sub> | Intern - Maintenance Engineering & Services<br><sub>🎓 AME / degree level (or equivalent) in Engineering or a rela…</sub> | Bangalore Area | — | — | — | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Intern---Maintenance-Engineering---Services_JR10449517) | 27d |
 | Airbus<br><sub>Industrial</sub> | Internship- Structures | Bangalore Area | 6 months | — | 6 mo | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Internship--Structures_JR10449142) | 38d |
 
-### Other (96)
+### Other (95)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
@@ -150,7 +150,6 @@
 | Stryker<br><sub>Industrial</sub> | MAKO Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578279) | 8d |
 | Stryker<br><sub>Industrial</sub> | MAKO Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578280) | 8d |
 | Stryker<br><sub>Industrial</sub> | MAKO Intern | Gurugram, India | — | — | — | [Apply](https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/MAKO-Intern_R578281) | 8d |
-| American Express<br><sub>Fintech</sub> | Apprentice | Gurugram, HR, India | — | — | — | [Apply](https://careers.americanexpress.com/en/sites/CX_1/job/26017437) | 10d |
 | Deutsche Bank<br><sub>Bank</sub> | BITS Intern - ETRM | Mumbai, Nirlon Knowledge Park | — | — | — | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/BITS-Intern---ETRM_R0457867) | 11d |
 | Deutsche Bank<br><sub>Bank</sub> | Intern | Mumbai, Nirlon Knowledge Park | — | — | — | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/Intern_R0457869) | 11d |
 | Deutsche Bank<br><sub>Bank</sub> | Intern | Mumbai, Nirlon Knowledge Park | — | — | — | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/Intern_R0457906) | 11d |
