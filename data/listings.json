@@ -1873,7 +1873,7 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "oracle_hcm",
     "status": "open",
@@ -2023,7 +2023,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-16T15:16:57.104549Z",
     "company": "Ixigo",
     "company_slug": "ixigo",
     "date_posted": "2026-12-09",
@@ -2036,10 +2036,10 @@
     "locations": [
       "Gurugram, , India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "smartrecruiters",
-    "status": "open",
+    "status": "closed",
     "title": "Product Intern",
     "url": "https://jobs.smartrecruiters.com/ixigo/744000166162589"
   },
@@ -4838,7 +4838,7 @@
     "locations": [
       "Pune - Business Bay"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -4847,7 +4847,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-16T15:16:57.104549Z",
     "company": "Deutsche Bank",
     "company_slug": "deutsche-bank",
     "date_posted": null,
@@ -4860,10 +4860,10 @@
     "locations": [
       "Pune - Business Bay"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "BITs Interns",
     "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/BITs-Interns_R0455626"
   },
@@ -4970,7 +4970,7 @@
     "locations": [
       "Mumbai, Nirlon Knowledge Park"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -4992,7 +4992,7 @@
     "locations": [
       "Mumbai, Nirlon Knowledge Park"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -5014,7 +5014,7 @@
     "locations": [
       "Mumbai, Nirlon Knowledge Park"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -5036,7 +5036,7 @@
     "locations": [
       "Mumbai, Nirlon Knowledge Park"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -5058,7 +5058,7 @@
     "locations": [
       "Mumbai, Nirlon Knowledge Park"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -5080,7 +5080,7 @@
     "locations": [
       "Mumbai, Nirlon Knowledge Park"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -5102,7 +5102,7 @@
     "locations": [
       "Mumbai, Nirlon Knowledge Park"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -5124,7 +5124,7 @@
     "locations": [
       "Mumbai, Nirlon Knowledge Park"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -5146,7 +5146,7 @@
     "locations": [
       "Mumbai, Nirlon Knowledge Park"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -7068,7 +7068,7 @@
     "closed_at": null,
     "company": "Salesforce",
     "company_slug": "salesforce",
-    "date_posted": "2026-12-14",
+    "date_posted": "2026-12-16",
     "enrichment": {
       "degree": "B.E/ B.Tech in Computer Science, Information Technology and Circuit Branch",
       "duration_months": null,
@@ -7084,12 +7084,12 @@
     "first_seen": "2026-11-11T11:30:59.844496Z",
     "id": "workday:salesforce:JR337715",
     "is_remote": false,
-    "last_seen": "2026-12-14",
+    "last_seen": "2026-12-16",
     "locations": [
       "India - Bangalore",
       "India - Hyderabad"
     ],
-    "missed_runs": 2,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -8735,7 +8735,7 @@
     "locations": [
       "Bengaluru, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
