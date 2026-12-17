@@ -1263,7 +1263,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-17T20:31:58.328036Z",
     "company": "Rubrik",
     "company_slug": "rubrik",
     "date_posted": "2026-11-26",
@@ -1276,10 +1276,10 @@
     "locations": [
       "Bangalore"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "greenhouse",
-    "status": "open",
+    "status": "closed",
     "title": "Software Engineer (UI) - Winter Intern",
     "url": "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157"
   },
@@ -6722,7 +6722,7 @@
     "first_seen": "2026-12-16T03:54:41.578441Z",
     "id": "workday:motorola-solutions:R69256",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "Bangalore offsite, India"
     ],
@@ -6748,7 +6748,7 @@
     "locations": [
       "Bangalore offsite, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -6770,7 +6770,7 @@
     "locations": [
       "Bangalore offsite, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -6788,7 +6788,7 @@
     "first_seen": "2026-12-16T03:54:41.578441Z",
     "id": "workday:motorola-solutions:R69626",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "Bangalore offsite, India"
     ],
@@ -6814,7 +6814,7 @@
     "locations": [
       "Bangalore, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -6832,7 +6832,7 @@
     "first_seen": "2026-12-16T03:54:41.578441Z",
     "id": "workday:motorola-solutions:R71591",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "Bangalore, India"
     ],
@@ -7133,7 +7133,7 @@
       "India - Bangalore",
       "India - Hyderabad"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
