@@ -1276,7 +1276,7 @@
     "locations": [
       "Bangalore"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "greenhouse",
     "status": "open",
@@ -2836,7 +2836,7 @@
     "first_seen": "2026-12-08T16:00:16.723192Z",
     "id": "workday:cadence:R56629",
     "is_remote": false,
-    "last_seen": "2026-12-13",
+    "last_seen": "2026-12-17",
     "locations": [
       "BANGALORE"
     ],
