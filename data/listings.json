@@ -1276,7 +1276,7 @@
     "locations": [
       "Bangalore"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "greenhouse",
     "status": "open",
@@ -1816,7 +1816,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-17T09:37:45.664897Z",
     "company": "American Express",
     "company_slug": "american-express",
     "date_posted": "2026-12-13",
@@ -1829,16 +1829,16 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "oracle_hcm",
-    "status": "open",
+    "status": "closed",
     "title": "Apprentice",
     "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017421"
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-17T09:37:45.664897Z",
     "company": "American Express",
     "company_slug": "american-express",
     "date_posted": "2026-12-13",
@@ -1851,10 +1851,10 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "oracle_hcm",
-    "status": "open",
+    "status": "closed",
     "title": "Apprentice",
     "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017437"
   },
@@ -2042,6 +2042,50 @@
     "status": "closed",
     "title": "Product Intern",
     "url": "https://jobs.smartrecruiters.com/ixigo/744000166162589"
+  },
+  {
+    "category": "product",
+    "closed_at": null,
+    "company": "PhonePe",
+    "company_slug": "phonepe",
+    "date_posted": "2026-12-17",
+    "enrichment": null,
+    "external_id": "1000000000008812",
+    "first_seen": "2026-12-17T09:37:45.664897Z",
+    "id": "smartrecruiters:phonepe:1000000000008812",
+    "is_remote": false,
+    "last_seen": "2026-12-17",
+    "locations": [
+      "Bengaluru, Karnataka, India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "smartrecruiters",
+    "status": "open",
+    "title": "Product Design Intern",
+    "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008812"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "PhonePe",
+    "company_slug": "phonepe",
+    "date_posted": "2026-12-17",
+    "enrichment": null,
+    "external_id": "1000000000008818",
+    "first_seen": "2026-12-17T09:37:45.664897Z",
+    "id": "smartrecruiters:phonepe:1000000000008818",
+    "is_remote": false,
+    "last_seen": "2026-12-17",
+    "locations": [
+      "Bengaluru, Karnataka, India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "smartrecruiters",
+    "status": "open",
+    "title": "Visual Design Intern",
+    "url": "https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008818"
   },
   {
     "category": "other",
@@ -6505,7 +6549,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604253",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "Hyderabad"
     ],
@@ -6535,7 +6579,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604254",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "Hyderabad"
     ],
@@ -6565,7 +6609,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604255",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "Hyderabad"
     ],
@@ -6595,7 +6639,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604256",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "Hyderabad"
     ],
@@ -6625,7 +6669,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604257",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-17",
     "locations": [
       "Hyderabad"
     ],
