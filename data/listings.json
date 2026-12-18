@@ -157,6 +157,28 @@
     "url": "https://www.google.com/about/careers/applications/jobs/results/109976286780105414"
   },
   {
+    "category": "data_ml",
+    "closed_at": null,
+    "company": "Google",
+    "company_slug": "google",
+    "date_posted": "2026-12-18",
+    "enrichment": null,
+    "external_id": "116926126638408390",
+    "first_seen": "2026-12-18T15:41:58.796609Z",
+    "id": "custom:google:116926126638408390",
+    "is_remote": false,
+    "last_seen": "2026-12-18",
+    "locations": [
+      "Hyderabad, Telangana, India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "custom",
+    "status": "open",
+    "title": "Research Scientist PhD Intern, Summer 2027",
+    "url": "https://www.google.com/about/careers/applications/jobs/results/116926126638408390"
+  },
+  {
     "category": "swe",
     "closed_at": null,
     "company": "Google",
@@ -1839,23 +1861,23 @@
   },
   {
     "category": "other",
-    "closed_at": "2026-12-17T09:37:45.664897Z",
+    "closed_at": null,
     "company": "American Express",
     "company_slug": "american-express",
-    "date_posted": "2026-12-13",
+    "date_posted": "2026-12-18",
     "enrichment": null,
     "external_id": "26017421",
     "first_seen": "2026-12-03T18:31:20.881057Z",
     "id": "oracle_hcm:american-express:26017421",
     "is_remote": false,
-    "last_seen": "2026-12-16",
+    "last_seen": "2026-12-18",
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": false,
     "source": "oracle_hcm",
-    "status": "closed",
+    "status": "open",
     "title": "Apprentice",
     "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017421"
   },
