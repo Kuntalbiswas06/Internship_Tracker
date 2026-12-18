@@ -1,6 +1,6 @@
 
 <!-- LISTINGS:START -->
-**148 open internships** across 32 companies · Last updated: 2026-12-18 (IST)
+**149 open internships** across 32 companies · Last updated: 2026-12-18 (IST)
 
 ### Software Engineering (31)
 
@@ -86,10 +86,11 @@
 | Airbus<br><sub>Industrial</sub> | Intern - Maintenance Engineering & Services<br><sub>🎓 AME / degree level (or equivalent) in Engineering or a rela…</sub> | Bangalore Area | — | — | — | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Intern---Maintenance-Engineering---Services_JR10449517) | 32d |
 | Airbus<br><sub>Industrial</sub> | Internship- Structures | Bangalore Area | 6 months | — | 6 mo | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Internship--Structures_JR10449142) | 43d |
 
-### Other (94)
+### Other (95)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
+| Paytm<br><sub>Fintech</sub> | Intern - Business Growth(Broking) - Paytm Money | Mumbai, Maharashtra; Bangalore, Karnataka | — | — | — | [Apply](https://jobs.lever.co/paytm/e3c540e6-83f6-442e-a8ad-4943d0e49aba) | 0d |
 | PhonePe<br><sub>Fintech</sub> | Visual Design Intern | Bengaluru, Karnataka, India | — | — | — | [Apply](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008818) | 1d |
 | Analog Devices<br><sub>Semiconductor</sub> | Design Evaluation Intern | India, Bangalore, Nova | — | — | — | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Design-Evaluation-Intern_R269128) | 2d |
 | Motorola Solutions<br><sub>Big Tech</sub> | Business Analyst - Intern | Bangalore offsite, India | — | — | — | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Business-Analyst---Intern_R69551) | 2d |

@@ -598,7 +598,7 @@
     "first_seen": "2026-11-04T20:51:05.533083Z",
     "id": "eightfold:eaton:687239705382",
     "is_remote": false,
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "locations": [
       "Pune, Maharashtra, IND, 411014"
     ],
@@ -740,7 +740,7 @@
     "first_seen": "2026-11-27T08:14:42.486484Z",
     "id": "eightfold:eaton:687240496341",
     "is_remote": false,
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "locations": [
       "Pune, Maharashtra, IND, 411014"
     ],
@@ -762,7 +762,7 @@
     "first_seen": "2026-11-27T08:14:42.486484Z",
     "id": "eightfold:eaton:687240496622",
     "is_remote": false,
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "locations": [
       "Pune, Maharashtra, IND, 411014"
     ],
@@ -822,7 +822,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556917519",
     "is_remote": false,
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -852,7 +852,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556978896",
     "is_remote": false,
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -916,7 +916,7 @@
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "eightfold",
     "status": "open",
@@ -934,7 +934,7 @@
     "first_seen": "2026-12-10T20:20:33.961173Z",
     "id": "eightfold:microsoft:1970393557114754",
     "is_remote": false,
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -1019,7 +1019,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:qualcomm:446719784824",
     "is_remote": false,
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "locations": [
       "Bangalore, India",
       "Hyderabad, Telangāna, India"
@@ -1050,7 +1050,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:qualcomm:446719785836",
     "is_remote": false,
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "locations": [
       "Hyderabad, Telangāna, India"
     ],
@@ -1421,7 +1421,7 @@
     "locations": [
       "Bangalore, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "lever",
     "status": "open",
@@ -1493,6 +1493,29 @@
     "status": "closed",
     "title": "Learning Experience Design Intern",
     "url": "https://jobs.lever.co/paytm/c8886602-f1b7-4c08-b181-f4d36b2d0e80"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Paytm",
+    "company_slug": "paytm",
+    "date_posted": "2026-12-18",
+    "enrichment": null,
+    "external_id": "e3c540e6-83f6-442e-a8ad-4943d0e49aba",
+    "first_seen": "2026-12-18T08:53:46.276386Z",
+    "id": "lever:paytm:e3c540e6-83f6-442e-a8ad-4943d0e49aba",
+    "is_remote": false,
+    "last_seen": "2026-12-18",
+    "locations": [
+      "Mumbai, Maharashtra",
+      "Bangalore, Karnataka"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "lever",
+    "status": "open",
+    "title": "Intern - Business Growth(Broking) - Paytm Money",
+    "url": "https://jobs.lever.co/paytm/e3c540e6-83f6-442e-a8ad-4943d0e49aba"
   },
   {
     "category": "other",
@@ -6549,7 +6572,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604253",
     "is_remote": false,
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "locations": [
       "Hyderabad"
     ],
@@ -6579,7 +6602,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604254",
     "is_remote": false,
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "locations": [
       "Hyderabad"
     ],
@@ -6609,7 +6632,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604255",
     "is_remote": false,
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "locations": [
       "Hyderabad"
     ],
@@ -6639,7 +6662,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604256",
     "is_remote": false,
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "locations": [
       "Hyderabad"
     ],
@@ -6669,7 +6692,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604257",
     "is_remote": false,
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-18",
     "locations": [
       "Hyderabad"
     ],
