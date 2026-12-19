@@ -620,7 +620,7 @@
     "first_seen": "2026-11-04T20:51:05.533083Z",
     "id": "eightfold:eaton:687239705382",
     "is_remote": false,
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "locations": [
       "Pune, Maharashtra, IND, 411014"
     ],
@@ -762,7 +762,7 @@
     "first_seen": "2026-11-27T08:14:42.486484Z",
     "id": "eightfold:eaton:687240496341",
     "is_remote": false,
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "locations": [
       "Pune, Maharashtra, IND, 411014"
     ],
@@ -784,7 +784,7 @@
     "first_seen": "2026-11-27T08:14:42.486484Z",
     "id": "eightfold:eaton:687240496622",
     "is_remote": false,
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "locations": [
       "Pune, Maharashtra, IND, 411014"
     ],
@@ -844,7 +844,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556917519",
     "is_remote": false,
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -874,7 +874,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556978896",
     "is_remote": false,
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -917,7 +917,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-19T18:54:58.326608Z",
     "company": "Microsoft",
     "company_slug": "microsoft",
     "date_posted": "2026-10-23",
@@ -938,10 +938,10 @@
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "eightfold",
-    "status": "open",
+    "status": "closed",
     "title": "Security Research INTERN",
     "url": "https://apply.careers.microsoft.com/careers/job/1970393557043380"
   },
@@ -956,7 +956,7 @@
     "first_seen": "2026-12-10T20:20:33.961173Z",
     "id": "eightfold:microsoft:1970393557114754",
     "is_remote": false,
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -1041,7 +1041,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:qualcomm:446719784824",
     "is_remote": false,
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "locations": [
       "Bangalore, India",
       "Hyderabad, Telangāna, India"
@@ -1072,7 +1072,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:qualcomm:446719785836",
     "is_remote": false,
-    "last_seen": "2026-12-18",
+    "last_seen": "2026-12-19",
     "locations": [
       "Hyderabad, Telangāna, India"
     ],
@@ -1443,7 +1443,7 @@
     "locations": [
       "Bangalore, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "lever",
     "status": "open",
