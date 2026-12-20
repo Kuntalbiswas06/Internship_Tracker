@@ -2807,7 +2807,7 @@
     "first_seen": "2026-12-19T14:44:15.392032Z",
     "id": "workday:analog-devices:R269117",
     "is_remote": false,
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-20",
     "locations": [
       "India, Bangalore, Nova"
     ],
@@ -2829,7 +2829,7 @@
     "first_seen": "2026-12-16T03:54:41.578441Z",
     "id": "workday:analog-devices:R269128",
     "is_remote": false,
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-20",
     "locations": [
       "India, Bangalore, Nova"
     ],
@@ -2885,7 +2885,7 @@
     "locations": [
       "Bangalore, Karnataka"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -6929,7 +6929,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "workday:nvidia:JR2024423",
     "is_remote": false,
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-20",
     "locations": [
       "India, Bengaluru"
     ],
