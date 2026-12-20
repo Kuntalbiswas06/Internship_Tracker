@@ -2,10 +2,15 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**202 closed** · Last updated: 2026-12-20 (IST)
+**207 closed** · Last updated: 2026-12-20 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
+| Deutsche Bank<br><sub>Bank</sub> | BITs Interns | Pune - Business Bay | — | — | — | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/BITs-Interns_R0455625) | 2026-11-30 | 2026-12-20 |
+| Deutsche Bank<br><sub>Bank</sub> | BITs Interns Jan -June 2027 | Mumbai, Nirlon Knowledge Park | 2027 | — | — | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/BITs-Interns-Jan--June-2027_R0457628) | 2026-11-30 | 2026-12-20 |
+| Deutsche Bank<br><sub>Bank</sub> | BITs Interns Jan -June 2027 | Mumbai, Nirlon Knowledge Park | 2027 | — | — | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/BITs-Interns-Jan--June-2027_R0457629) | 2026-11-30 | 2026-12-20 |
+| Deutsche Bank<br><sub>Bank</sub> | BITs Interns Jan -June 2027 | Mumbai, Nirlon Knowledge Park | 2027 | — | — | [Apply](https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/BITs-Interns-Jan--June-2027_R0457631) | 2026-11-30 | 2026-12-20 |
+| Hevo Data<br><sub>SaaS</sub> | Associate Software Development Engineer (SDE) Intern<br><sub>🎓 B Tech in Computer Science or equivalent</sub> | Bangalore, India | — | — | — | [Apply](https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a) | 2026-09-21 | 2026-12-20 |
 | Microsoft<br><sub>Big Tech</sub> | Security Research INTERN<br><sub>🎓 Bachelor's Degree in Statistics, Mathematics, Computer Scie…</sub> | India, Multiple Locations, Multiple Locations | — | — | — | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557043380) | 2026-10-23 | 2026-12-20 |
 | Salesforce<br><sub>Big Tech</sub> | Summer 2027 Intern - Software Engineer<br><sub>🎓 B.E/ B.Tech in Computer Science, Information Technology and…</sub> | India - Bangalore; India - Hyderabad | Summer 2027 | 2028 | — | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715) | 2026-12-16 | 2026-12-18 |
 | Rubrik<br><sub>Big Tech</sub> | Software Engineer (UI) - Winter Intern | Bangalore | — | — | — | [Apply](https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157) | 2026-11-26 | 2026-12-18 |

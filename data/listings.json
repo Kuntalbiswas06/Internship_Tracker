@@ -620,7 +620,7 @@
     "first_seen": "2026-11-04T20:51:05.533083Z",
     "id": "eightfold:eaton:687239705382",
     "is_remote": false,
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-20",
     "locations": [
       "Pune, Maharashtra, IND, 411014"
     ],
@@ -762,7 +762,7 @@
     "first_seen": "2026-11-27T08:14:42.486484Z",
     "id": "eightfold:eaton:687240496341",
     "is_remote": false,
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-20",
     "locations": [
       "Pune, Maharashtra, IND, 411014"
     ],
@@ -784,7 +784,7 @@
     "first_seen": "2026-11-27T08:14:42.486484Z",
     "id": "eightfold:eaton:687240496622",
     "is_remote": false,
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-20",
     "locations": [
       "Pune, Maharashtra, IND, 411014"
     ],
@@ -1422,7 +1422,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-20T11:14:08.322896Z",
     "company": "Hevo Data",
     "company_slug": "hevo-data",
     "date_posted": "2026-09-21",
@@ -1443,10 +1443,10 @@
     "locations": [
       "Bangalore, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "lever",
-    "status": "open",
+    "status": "closed",
     "title": "Associate Software Development Engineer (SDE) Intern",
     "url": "https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a"
   },
@@ -4936,7 +4936,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-20T11:14:08.322896Z",
     "company": "Deutsche Bank",
     "company_slug": "deutsche-bank",
     "date_posted": null,
@@ -4949,10 +4949,10 @@
     "locations": [
       "Pune - Business Bay"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "BITs Interns",
     "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/BITs-Interns_R0455625"
   },
@@ -5081,7 +5081,7 @@
     "locations": [
       "Mumbai, Nirlon Knowledge Park"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -5090,7 +5090,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-20T11:14:08.322896Z",
     "company": "Deutsche Bank",
     "company_slug": "deutsche-bank",
     "date_posted": null,
@@ -5103,16 +5103,16 @@
     "locations": [
       "Mumbai, Nirlon Knowledge Park"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "BITs Interns Jan -June 2027",
     "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/BITs-Interns-Jan--June-2027_R0457628"
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-20T11:14:08.322896Z",
     "company": "Deutsche Bank",
     "company_slug": "deutsche-bank",
     "date_posted": null,
@@ -5125,10 +5125,10 @@
     "locations": [
       "Mumbai, Nirlon Knowledge Park"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "BITs Interns Jan -June 2027",
     "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/BITs-Interns-Jan--June-2027_R0457629"
   },
@@ -5147,7 +5147,7 @@
     "locations": [
       "Mumbai, Nirlon Knowledge Park"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -5156,7 +5156,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-20T11:14:08.322896Z",
     "company": "Deutsche Bank",
     "company_slug": "deutsche-bank",
     "date_posted": null,
@@ -5169,10 +5169,10 @@
     "locations": [
       "Mumbai, Nirlon Knowledge Park"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "BITs Interns Jan -June 2027",
     "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/BITs-Interns-Jan--June-2027_R0457631"
   },
@@ -5191,7 +5191,7 @@
     "locations": [
       "Mumbai, Nirlon Knowledge Park"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -5213,7 +5213,7 @@
     "locations": [
       "Mumbai, Nirlon Knowledge Park"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -5235,7 +5235,7 @@
     "locations": [
       "Mumbai, Nirlon Knowledge Park"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -5257,7 +5257,7 @@
     "locations": [
       "Mumbai, Nirlon Knowledge Park"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
