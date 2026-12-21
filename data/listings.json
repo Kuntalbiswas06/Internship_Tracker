@@ -193,7 +193,7 @@
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "custom",
     "status": "open",
@@ -620,7 +620,7 @@
     "first_seen": "2026-11-04T20:51:05.533083Z",
     "id": "eightfold:eaton:687239705382",
     "is_remote": false,
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "locations": [
       "Pune, Maharashtra, IND, 411014"
     ],
@@ -762,7 +762,7 @@
     "first_seen": "2026-11-27T08:14:42.486484Z",
     "id": "eightfold:eaton:687240496341",
     "is_remote": false,
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "locations": [
       "Pune, Maharashtra, IND, 411014"
     ],
@@ -784,7 +784,7 @@
     "first_seen": "2026-11-27T08:14:42.486484Z",
     "id": "eightfold:eaton:687240496622",
     "is_remote": false,
-    "last_seen": "2026-12-20",
+    "last_seen": "2026-12-21",
     "locations": [
       "Pune, Maharashtra, IND, 411014"
     ],
@@ -1487,7 +1487,7 @@
     "locations": [
       "Noida, Uttar Pradesh"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "lever",
     "status": "open",
@@ -1509,7 +1509,7 @@
     "locations": [
       "Noida, Uttar Pradesh"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "lever",
     "status": "open",
@@ -1696,7 +1696,7 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "oracle_hcm",
     "status": "open",
@@ -6815,7 +6815,7 @@
     "locations": [
       "Bangalore offsite, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -6837,7 +6837,7 @@
     "locations": [
       "Bangalore offsite, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -6859,7 +6859,7 @@
     "locations": [
       "Bangalore offsite, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -6881,7 +6881,7 @@
     "locations": [
       "Bangalore offsite, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -6903,7 +6903,7 @@
     "locations": [
       "Bangalore, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -6921,7 +6921,7 @@
     "first_seen": "2026-12-16T03:54:41.578441Z",
     "id": "workday:motorola-solutions:R71591",
     "is_remote": false,
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-21",
     "locations": [
       "Bangalore, India"
     ],
@@ -6931,6 +6931,28 @@
     "status": "open",
     "title": "Industrial Design Intern",
     "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Industrial-Design-Intern_R71591"
+  },
+  {
+    "category": "data_ml",
+    "closed_at": null,
+    "company": "Motorola Solutions",
+    "company_slug": "motorola-solutions",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "R71679",
+    "first_seen": "2026-12-21T19:31:42.786594Z",
+    "id": "workday:motorola-solutions:R71679",
+    "is_remote": false,
+    "last_seen": "2026-12-21",
+    "locations": [
+      "Bangalore, India (ZIN114)"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "AI Native Experience Design Intern",
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India-ZIN114/AI-Native-Experience-Design-Intern_R71679"
   },
   {
     "category": "data_ml",
