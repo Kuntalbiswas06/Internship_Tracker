@@ -193,7 +193,7 @@
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "custom",
     "status": "open",
@@ -1473,6 +1473,28 @@
     "url": "https://jobs.lever.co/paytm/0a6e7022-caaf-4bc3-b6e9-d5dd90c44cf8"
   },
   {
+    "category": "other",
+    "closed_at": null,
+    "company": "Paytm",
+    "company_slug": "paytm",
+    "date_posted": "2026-12-21",
+    "enrichment": null,
+    "external_id": "b5603813-c0a1-443a-8905-580b81b74afc",
+    "first_seen": "2026-12-21T09:47:09.318019Z",
+    "id": "lever:paytm:b5603813-c0a1-443a-8905-580b81b74afc",
+    "is_remote": false,
+    "last_seen": "2026-12-21",
+    "locations": [
+      "Noida, Uttar Pradesh"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "lever",
+    "status": "open",
+    "title": "Intern - Admin team",
+    "url": "https://jobs.lever.co/paytm/b5603813-c0a1-443a-8905-580b81b74afc"
+  },
+  {
     "category": "product",
     "closed_at": null,
     "company": "Paytm",
@@ -1487,7 +1509,7 @@
     "locations": [
       "Noida, Uttar Pradesh"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "lever",
     "status": "open",
