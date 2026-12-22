@@ -1941,7 +1941,7 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "oracle_hcm",
     "status": "open",
@@ -2104,7 +2104,7 @@
     "locations": [
       "Bangalore, Karnātaka, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "phenom",
     "status": "open",
@@ -6683,7 +6683,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604253",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "locations": [
       "Hyderabad"
     ],
@@ -6713,7 +6713,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604254",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "locations": [
       "Hyderabad"
     ],
@@ -6743,7 +6743,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604255",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "locations": [
       "Hyderabad"
     ],
@@ -6773,7 +6773,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604256",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "locations": [
       "Hyderabad"
     ],
@@ -6803,7 +6803,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604257",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "locations": [
       "Hyderabad"
     ],
@@ -7355,7 +7355,7 @@
     "locations": [
       "India - Bangalore"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
