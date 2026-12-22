@@ -1474,7 +1474,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-22T08:03:06.859890Z",
     "company": "Paytm",
     "company_slug": "paytm",
     "date_posted": "2026-12-21",
@@ -1487,10 +1487,10 @@
     "locations": [
       "Noida, Uttar Pradesh"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "lever",
-    "status": "open",
+    "status": "closed",
     "title": "Intern - Admin team",
     "url": "https://jobs.lever.co/paytm/b5603813-c0a1-443a-8905-580b81b74afc"
   },
@@ -1675,7 +1675,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-22T08:03:06.859890Z",
     "company": "American Express",
     "company_slug": "american-express",
     "date_posted": "2026-12-14",
@@ -1696,10 +1696,10 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "oracle_hcm",
-    "status": "open",
+    "status": "closed",
     "title": "Apprentice",
     "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26016514"
   },
