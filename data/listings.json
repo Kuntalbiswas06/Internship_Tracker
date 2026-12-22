@@ -54,7 +54,7 @@
     "first_seen": "2026-12-15T08:32:01.649935Z",
     "id": "custom:amazon:10627610",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "locations": [
       "Mumbai, Maharashtra, India"
     ],
@@ -120,7 +120,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:google:109375266236572358",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "locations": [
       "Bengaluru, Karnataka, India",
       "Hyderabad, Telangana, India"
@@ -143,7 +143,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:google:109976286780105414",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "locations": [
       "Bengaluru, Karnataka, India",
       "Hyderabad, Telangana, India",
@@ -167,7 +167,7 @@
     "first_seen": "2026-12-18T15:41:58.796609Z",
     "id": "custom:google:116926126638408390",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "locations": [
       "Hyderabad, Telangana, India"
     ],
@@ -180,7 +180,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-22T01:49:11.157985Z",
     "company": "Google",
     "company_slug": "google",
     "date_posted": "2026-12-10",
@@ -193,10 +193,10 @@
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "custom",
-    "status": "open",
+    "status": "closed",
     "title": "Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English)",
     "url": "https://www.google.com/about/careers/applications/jobs/results/139460656104383174"
   },
@@ -277,7 +277,7 @@
     "first_seen": "2026-11-05T06:40:40.713522Z",
     "id": "custom:juspay:B-I01",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "locations": [
       "Bangalore"
     ],
@@ -299,7 +299,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:DEV-BE02",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "locations": [
       "Bangalore"
     ],
@@ -321,7 +321,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:DEV-BE04",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "locations": [
       "Mumbai"
     ],
@@ -343,7 +343,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:PDE01",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "locations": [
       "Bangalore"
     ],
@@ -365,7 +365,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "custom:juspay:PSE02",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "locations": [
       "Bangalore"
     ],
@@ -387,7 +387,7 @@
     "first_seen": "2026-11-17T13:20:43.066677Z",
     "id": "custom:juspay:QE05",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "locations": [
       "Bangalore"
     ],
@@ -409,7 +409,7 @@
     "first_seen": "2026-12-10T20:20:33.961173Z",
     "id": "custom:quadeye:10",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "locations": [
       "Gurgaon"
     ],
@@ -431,7 +431,7 @@
     "first_seen": "2026-12-10T20:20:33.961173Z",
     "id": "custom:quadeye:12",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "locations": [
       "Gurgaon"
     ],
@@ -1011,7 +1011,7 @@
     "first_seen": "2026-12-16T03:54:41.578441Z",
     "id": "eightfold:paypal:274924005687",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "locations": [
       "Chennai, Tamil Nadu, India"
     ],
@@ -1210,7 +1210,7 @@
     "first_seen": "2026-11-03T04:40:40.226192Z",
     "id": "greenhouse:rubrik:8166537",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "locations": [
       "Bangalore"
     ],
@@ -1272,7 +1272,7 @@
     "first_seen": "2026-11-04T07:40:46.618761Z",
     "id": "greenhouse:rubrik:8345283",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "locations": [
       "Bangalore"
     ],
@@ -1487,7 +1487,7 @@
     "locations": [
       "Noida, Uttar Pradesh"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "lever",
     "status": "open",
@@ -1496,7 +1496,7 @@
   },
   {
     "category": "product",
-    "closed_at": null,
+    "closed_at": "2026-12-22T01:49:11.157985Z",
     "company": "Paytm",
     "company_slug": "paytm",
     "date_posted": "2026-12-09",
@@ -1509,10 +1509,10 @@
     "locations": [
       "Noida, Uttar Pradesh"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "lever",
-    "status": "open",
+    "status": "closed",
     "title": "Product Design Intern - Growth & Communication",
     "url": "https://jobs.lever.co/paytm/c8082bf7-3201-492a-ac9e-dee0d1af7ed7"
   },
@@ -1549,7 +1549,7 @@
     "first_seen": "2026-12-18T08:53:46.276386Z",
     "id": "lever:paytm:e3c540e6-83f6-442e-a8ad-4943d0e49aba",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "locations": [
       "Mumbai, Maharashtra",
       "Bangalore, Karnataka"
@@ -1696,7 +1696,7 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "oracle_hcm",
     "status": "open",
@@ -1848,7 +1848,7 @@
     "first_seen": "2026-11-30T12:25:42.053905Z",
     "id": "oracle_hcm:american-express:26017162",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "locations": [
       "Gurugram, HR, India"
     ],
@@ -1892,7 +1892,7 @@
     "first_seen": "2026-12-03T18:31:20.881057Z",
     "id": "oracle_hcm:american-express:26017421",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "locations": [
       "Gurugram, HR, India"
     ],
@@ -2033,7 +2033,7 @@
     "first_seen": "2026-10-28T20:02:15.898496Z",
     "id": "phenom:adobe:R173016",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "locations": [
       "Bangalore, Karnātaka, India"
     ],
@@ -2121,7 +2121,7 @@
     "first_seen": "2026-12-17T09:37:45.664897Z",
     "id": "smartrecruiters:phonepe:1000000000008812",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
@@ -2143,7 +2143,7 @@
     "first_seen": "2026-12-17T09:37:45.664897Z",
     "id": "smartrecruiters:phonepe:1000000000008818",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
@@ -6973,7 +6973,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "workday:nvidia:JR2024423",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-22",
     "locations": [
       "India, Bengaluru"
     ],
@@ -7069,7 +7069,7 @@
     "locations": [
       "Pune"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -7167,6 +7167,28 @@
     "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Intern_590822"
   },
   {
+    "category": "other",
+    "closed_at": null,
+    "company": "Philips",
+    "company_slug": "philips",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "593810",
+    "first_seen": "2026-12-22T01:49:11.157985Z",
+    "id": "workday:philips:593810",
+    "is_remote": false,
+    "last_seen": "2026-12-22",
+    "locations": [
+      "Chennai (ex Madras)"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "Apprentice - Product Configuration Management",
+    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Apprentice---Product-Configuration-Management_593810"
+  },
+  {
     "category": "data_ml",
     "closed_at": "2026-11-17T12:20:42.977678Z",
     "company": "Philips",
@@ -7217,6 +7239,28 @@
     "status": "closed",
     "title": "Software Intern",
     "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Software-Intern_596114"
+  },
+  {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Philips",
+    "company_slug": "philips",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "597896",
+    "first_seen": "2026-12-22T01:49:11.157985Z",
+    "id": "workday:philips:597896",
+    "is_remote": false,
+    "last_seen": "2026-12-22",
+    "locations": [
+      "Bangalore"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "Apprentice Software Intern",
+    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Apprentice-Software-Intern_597896"
   },
   {
     "category": "swe",
