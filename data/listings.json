@@ -273,6 +273,28 @@
     "company_slug": "juspay",
     "date_posted": null,
     "enrichment": null,
+    "external_id": "AA01",
+    "first_seen": "2026-12-23T15:08:39.891004Z",
+    "id": "custom:juspay:AA01",
+    "is_remote": false,
+    "last_seen": "2026-12-23",
+    "locations": [
+      "Bangalore"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "custom",
+    "status": "open",
+    "title": "AML Associate Intern",
+    "url": "https://joinus.juspay.in/?jobId=AA01"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Juspay",
+    "company_slug": "juspay",
+    "date_posted": null,
+    "enrichment": null,
     "external_id": "B-I01",
     "first_seen": "2026-11-05T06:40:40.713522Z",
     "id": "custom:juspay:B-I01",
@@ -1994,6 +2016,28 @@
   },
   {
     "category": "other",
+    "closed_at": null,
+    "company": "American Express",
+    "company_slug": "american-express",
+    "date_posted": "2026-12-23",
+    "enrichment": null,
+    "external_id": "26018265",
+    "first_seen": "2026-12-23T15:08:39.891004Z",
+    "id": "oracle_hcm:american-express:26018265",
+    "is_remote": false,
+    "last_seen": "2026-12-23",
+    "locations": [
+      "Gurugram, HR, India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "oracle_hcm",
+    "status": "open",
+    "title": "Apprentice",
+    "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26018265"
+  },
+  {
+    "category": "other",
     "closed_at": "2026-11-11T00:50:42.495109Z",
     "company": "Nokia",
     "company_slug": "nokia",
@@ -2170,7 +2214,7 @@
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "smartrecruiters",
     "status": "open",
@@ -2192,7 +2236,7 @@
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "smartrecruiters",
     "status": "open",
@@ -2878,7 +2922,7 @@
     "locations": [
       "India, Bangalore, Nova"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -2900,7 +2944,7 @@
     "locations": [
       "India, Bangalore, Nova"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -6060,12 +6104,34 @@
       "Pune, Maharashtra, India",
       "Gurugram, Haryana, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "workday",
     "status": "open",
     "title": "College Intern - Technical",
     "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern---Technical_3169164-1"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "HP",
+    "company_slug": "hp",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "UNI4993-1",
+    "first_seen": "2026-12-23T15:08:39.891004Z",
+    "id": "workday:hp:UNI4993-1",
+    "is_remote": false,
+    "last_seen": "2026-12-23",
+    "locations": [
+      "Bengaluru, Karnataka, India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "College Intern",
+    "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern_UNI4993-1"
   },
   {
     "category": "data_ml",
