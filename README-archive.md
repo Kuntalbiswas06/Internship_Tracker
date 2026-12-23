@@ -2,10 +2,12 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**216 closed** · Last updated: 2026-12-23 (IST)
+**218 closed** · Last updated: 2026-12-23 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
+| Adobe<br><sub>Big Tech</sub> | Adobe Intern FY27 | Bangalore, Karnātaka, India | — | — | — | [Apply](https://careers.adobe.com/us/en/job/R173562) | 2026-12-22 | 2026-12-23 |
+| American Express<br><sub>Fintech</sub> | Apprentice | Gurugram, HR, India | — | — | — | [Apply](https://careers.americanexpress.com/en/sites/CX_1/job/26017421) | 2026-12-18 | 2026-12-23 |
 | American Express<br><sub>Fintech</sub> | Apprentice<br><sub>🎓 Bachelor’s degree</sub> | Gurugram, HR, India | — | — | — | [Apply](https://careers.americanexpress.com/en/sites/CX_1/job/26016514) | 2026-12-14 | 2026-12-22 |
 | Paytm<br><sub>Fintech</sub> | Intern - Admin team | Noida, Uttar Pradesh | — | — | — | [Apply](https://jobs.lever.co/paytm/b5603813-c0a1-443a-8905-580b81b74afc) | 2026-12-21 | 2026-12-22 |
 | Google<br><sub>Big Tech</sub> | Customer and Partner Solutions Engineering Intern, BS/MS, Summer 2027 (English) | Bengaluru, Karnataka, India | Summer 2027 | — | — | [Apply](https://www.google.com/about/careers/applications/jobs/results/139460656104383174) | 2026-12-10 | 2026-12-22 |

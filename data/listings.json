@@ -844,7 +844,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556917519",
     "is_remote": false,
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-23",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -874,7 +874,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556978896",
     "is_remote": false,
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-23",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -950,13 +950,13 @@
     "closed_at": null,
     "company": "Microsoft",
     "company_slug": "microsoft",
-    "date_posted": "2026-12-08",
+    "date_posted": "2026-12-21",
     "enrichment": null,
     "external_id": "1970393557114754",
     "first_seen": "2026-12-10T20:20:33.961173Z",
     "id": "eightfold:microsoft:1970393557114754",
     "is_remote": false,
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-23",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -1086,7 +1086,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:qualcomm:446719784824",
     "is_remote": false,
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-23",
     "locations": [
       "Bangalore, India",
       "Hyderabad, Telangāna, India"
@@ -1117,7 +1117,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:qualcomm:446719785836",
     "is_remote": false,
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-23",
     "locations": [
       "Hyderabad, Telangāna, India"
     ],
@@ -1928,7 +1928,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-23T07:22:46.427542Z",
     "company": "American Express",
     "company_slug": "american-express",
     "date_posted": "2026-12-18",
@@ -1941,10 +1941,10 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "oracle_hcm",
-    "status": "open",
+    "status": "closed",
     "title": "Apprentice",
     "url": "https://careers.americanexpress.com/en/sites/CX_1/job/26017421"
   },
@@ -2091,7 +2091,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-23T07:22:46.427542Z",
     "company": "Adobe",
     "company_slug": "adobe",
     "date_posted": "2026-12-22",
@@ -2104,10 +2104,10 @@
     "locations": [
       "Bangalore, Karnātaka, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "phenom",
-    "status": "open",
+    "status": "closed",
     "title": "Adobe Intern FY27",
     "url": "https://careers.adobe.com/us/en/job/R173562"
   },
@@ -6683,7 +6683,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604253",
     "is_remote": false,
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "locations": [
       "Hyderabad"
     ],
@@ -6713,7 +6713,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604254",
     "is_remote": false,
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "locations": [
       "Hyderabad"
     ],
@@ -6743,7 +6743,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604255",
     "is_remote": false,
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "locations": [
       "Hyderabad"
     ],
@@ -6773,7 +6773,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604256",
     "is_remote": false,
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "locations": [
       "Hyderabad"
     ],
@@ -6803,7 +6803,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604257",
     "is_remote": false,
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "locations": [
       "Hyderabad"
     ],
@@ -7018,7 +7018,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "workday:nvidia:JR2024423",
     "is_remote": false,
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "locations": [
       "India, Bengaluru"
     ],
@@ -7351,11 +7351,11 @@
     "first_seen": "2026-12-22T15:47:13.076305Z",
     "id": "workday:salesforce:JR369932",
     "is_remote": false,
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-23",
     "locations": [
       "India - Bangalore"
     ],
-    "missed_runs": 2,
+    "missed_runs": 0,
     "notified": false,
     "source": "workday",
     "status": "open",
