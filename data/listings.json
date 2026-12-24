@@ -775,7 +775,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-24T20:34:09.466979Z",
     "company": "Eaton",
     "company_slug": "eaton",
     "date_posted": "2026-11-26",
@@ -788,16 +788,16 @@
     "locations": [
       "Pune, Maharashtra, IND, 411014"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "eightfold",
-    "status": "open",
+    "status": "closed",
     "title": "Apprentice. IT. Development Program",
     "url": "https://eaton.eightfold.ai/careers/job/687240496341"
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-24T20:34:09.466979Z",
     "company": "Eaton",
     "company_slug": "eaton",
     "date_posted": "2026-11-26",
@@ -810,10 +810,10 @@
     "locations": [
       "Pune, Maharashtra, IND, 411014"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "eightfold",
-    "status": "open",
+    "status": "closed",
     "title": "Apprentice. IT. Development Program",
     "url": "https://eaton.eightfold.ai/careers/job/687240496622"
   },
@@ -6992,7 +6992,7 @@
     "locations": [
       "Bangalore offsite, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -7001,7 +7001,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-24T20:34:09.466979Z",
     "company": "Motorola Solutions",
     "company_slug": "motorola-solutions",
     "date_posted": null,
@@ -7014,16 +7014,16 @@
     "locations": [
       "Bangalore offsite, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Internship Trainee - Data Infrastructure",
     "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Internship-Trainee---Data-Infrastructure_R69295"
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-24T20:34:09.466979Z",
     "company": "Motorola Solutions",
     "company_slug": "motorola-solutions",
     "date_posted": null,
@@ -7036,10 +7036,10 @@
     "locations": [
       "Bangalore offsite, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Business Analyst - Intern",
     "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Business-Analyst---Intern_R69551"
   },
@@ -7058,7 +7058,7 @@
     "locations": [
       "Bangalore offsite, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -7067,7 +7067,7 @@
   },
   {
     "category": "data_ml",
-    "closed_at": null,
+    "closed_at": "2026-12-24T20:34:09.466979Z",
     "company": "Motorola Solutions",
     "company_slug": "motorola-solutions",
     "date_posted": null,
@@ -7080,10 +7080,10 @@
     "locations": [
       "Bangalore, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "AI Automation - Intern",
     "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/AI-Automation---Intern_R71000"
   },
@@ -7098,7 +7098,7 @@
     "first_seen": "2026-12-16T03:54:41.578441Z",
     "id": "workday:motorola-solutions:R71591",
     "is_remote": false,
-    "last_seen": "2026-12-21",
+    "last_seen": "2026-12-24",
     "locations": [
       "Bangalore, India"
     ],
@@ -7124,7 +7124,7 @@
     "locations": [
       "Bangalore, India (ZIN114)"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
