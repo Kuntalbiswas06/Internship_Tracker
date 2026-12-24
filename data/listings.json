@@ -788,7 +788,7 @@
     "locations": [
       "Pune, Maharashtra, IND, 411014"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "eightfold",
     "status": "open",
@@ -810,7 +810,7 @@
     "locations": [
       "Pune, Maharashtra, IND, 411014"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "eightfold",
     "status": "open",
@@ -1371,6 +1371,28 @@
     "status": "closed",
     "title": "Software Engineer (UI) - Winter Intern",
     "url": "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157"
+  },
+  {
+    "category": "product",
+    "closed_at": null,
+    "company": "Rubrik",
+    "company_slug": "rubrik",
+    "date_posted": "2026-12-24",
+    "enrichment": null,
+    "external_id": "8506024",
+    "first_seen": "2026-12-24T07:18:57.777628Z",
+    "id": "greenhouse:rubrik:8506024",
+    "is_remote": false,
+    "last_seen": "2026-12-24",
+    "locations": [
+      "Bangalore"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "greenhouse",
+    "status": "open",
+    "title": "Product Management Intern",
+    "url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024"
   },
   {
     "category": "swe",
@@ -6749,7 +6771,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604253",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "Hyderabad"
     ],
@@ -6779,7 +6801,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604254",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "Hyderabad"
     ],
@@ -6809,7 +6831,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604255",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "Hyderabad"
     ],
@@ -6839,7 +6861,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604256",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "Hyderabad"
     ],
@@ -6869,7 +6891,7 @@
     "first_seen": "2026-10-29T09:10:42.406658Z",
     "id": "workday:marvell:2604257",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "Hyderabad"
     ],
@@ -7084,7 +7106,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "workday:nvidia:JR2024423",
     "is_remote": false,
-    "last_seen": "2026-12-23",
+    "last_seen": "2026-12-24",
     "locations": [
       "India, Bengaluru"
     ],
