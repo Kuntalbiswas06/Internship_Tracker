@@ -2,10 +2,13 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**218 closed** · Last updated: 2026-12-24 (IST)
+**221 closed** · Last updated: 2026-12-24 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
+| PhonePe<br><sub>Fintech</sub> | Product Design Intern | Bengaluru, Karnataka, India | — | — | — | [Apply](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008812) | 2026-12-17 | 2026-12-24 |
+| PhonePe<br><sub>Fintech</sub> | Visual Design Intern | Bengaluru, Karnataka, India | — | — | — | [Apply](https://jobs.smartrecruiters.com/PHONEPELIMITED/1000000000008818) | 2026-12-17 | 2026-12-24 |
+| Wells Fargo<br><sub>Bank</sub> | 2027 CRDP Summer Internship - Early Careers | Bengaluru, India | 2027 | — | — | [Apply](https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/Bengaluru-India/XMLNAME-2027-CRDP-Summer-Internship---Early-Careers_R-566159) | 2026-12-02 | 2026-12-24 |
 | Adobe<br><sub>Big Tech</sub> | Adobe Intern FY27 | Bangalore, Karnātaka, India | — | — | — | [Apply](https://careers.adobe.com/us/en/job/R173562) | 2026-12-22 | 2026-12-23 |
 | American Express<br><sub>Fintech</sub> | Apprentice | Gurugram, HR, India | — | — | — | [Apply](https://careers.americanexpress.com/en/sites/CX_1/job/26017421) | 2026-12-18 | 2026-12-23 |
 | American Express<br><sub>Fintech</sub> | Apprentice<br><sub>🎓 Bachelor’s degree</sub> | Gurugram, HR, India | — | — | — | [Apply](https://careers.americanexpress.com/en/sites/CX_1/job/26016514) | 2026-12-14 | 2026-12-22 |
