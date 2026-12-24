@@ -788,7 +788,7 @@
     "locations": [
       "Pune, Maharashtra, IND, 411014"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "eightfold",
     "status": "open",
@@ -810,7 +810,7 @@
     "locations": [
       "Pune, Maharashtra, IND, 411014"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "eightfold",
     "status": "open",
@@ -2944,7 +2944,7 @@
     "locations": [
       "India, Bangalore, Nova"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -2966,7 +2966,7 @@
     "locations": [
       "India, Bangalore, Nova"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -3040,7 +3040,7 @@
     "locations": [
       "BANGALORE"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -4870,6 +4870,50 @@
     "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26013949"
   },
   {
+    "category": "other",
+    "closed_at": null,
+    "company": "Cigna",
+    "company_slug": "cigna",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "26015536",
+    "first_seen": "2026-12-24T14:56:29.751933Z",
+    "id": "workday:cigna:26015536",
+    "is_remote": false,
+    "last_seen": "2026-12-24",
+    "locations": [
+      "Hyderabad, India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "HIH - Co-Op/Intern (Non-US Only)",
+    "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26015536"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Cigna",
+    "company_slug": "cigna",
+    "date_posted": null,
+    "enrichment": null,
+    "external_id": "26015537-1",
+    "first_seen": "2026-12-24T14:56:29.751933Z",
+    "id": "workday:cigna:26015537-1",
+    "is_remote": false,
+    "last_seen": "2026-12-24",
+    "locations": [
+      "Hyderabad, India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "HIH - Co-Op/Intern (Non-US Only)",
+    "url": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/Hyderabad-India/HIH---Co-Op-Intern--Non-US-Only-_26015537-1"
+  },
+  {
     "category": "hardware",
     "closed_at": "2026-11-28T01:30:13.428064Z",
     "company": "Cisco",
@@ -5631,7 +5675,7 @@
     "locations": [
       "IND19-01-Bengaluru-EPIP 122 (Phase II)"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "workday",
     "status": "open",
@@ -5863,7 +5907,7 @@
     "locations": [
       "IND19-01-Bengaluru-EPIP 122 (Phase II)"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -6723,10 +6767,10 @@
   },
   {
     "category": "other",
-    "closed_at": "2026-12-01T20:53:16.366732Z",
+    "closed_at": null,
     "company": "LSEG",
     "company_slug": "lseg",
-    "date_posted": "2026-11-19",
+    "date_posted": "2026-12-21",
     "enrichment": {
       "degree": "Accounting, Finance, or a related field",
       "duration_months": null,
@@ -6740,15 +6784,15 @@
     "first_seen": "2026-11-19T07:31:01.063123Z",
     "id": "workday:lseg:R0125102",
     "is_remote": false,
-    "last_seen": "2026-11-28",
+    "last_seen": "2026-12-24",
     "locations": [
       "Colombo, Sri Lanka",
       "IND-Bangalore-A, RMZ Infinity"
     ],
-    "missed_runs": 3,
+    "missed_runs": 0,
     "notified": true,
     "source": "workday",
-    "status": "closed",
+    "status": "open",
     "title": "Intern, Accounts Receivables",
     "url": "https://lseg.wd3.myworkdayjobs.com/Careers/job/Colombo-Sri-Lanka/Intern--Accounts-Receivables_R0125102"
   },

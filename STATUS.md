@@ -2,21 +2,17 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 112 OK · 3 failing · 47 blocked by site protection · 12 not tracked · Last updated: 2026-12-24 (IST)
+**162 companies tracked** · 117 OK · 3 failing · 42 blocked by site protection · 12 not tracked · Last updated: 2026-12-24 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 30 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| JPMorgan Chase | oracle_hcm | ⚠️ failing for 1 run: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-24 | 0 |
-| Coursera | greenhouse | ⚠️ failing for 3 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-23 | 0 |
-| Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-23 | 2 |
+| AMD | custom | ⚠️ failing for 31 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| JPMorgan Chase | oracle_hcm | ⚠️ failing for 2 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-24 | 0 |
+| Coursera | greenhouse | ⚠️ failing for 4 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-23 | 0 |
 | Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 0 |
 | BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-23 | 0 |
-| Cadence | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-18 | 1 |
-| Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-23 | 0 |
 | Cohesity | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-23 | 0 |
 | Deutsche Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 0 |
-| Mastercard | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-23 | 0 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-01 | 0 |
 | Rippling | custom | 🛡️ blocked by the site's bot protection, will retry | 2026-12-17 | 0 |
 | Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-24 | 0 |
@@ -31,14 +27,12 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Equifax | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-19 | 0 |
 | F5 | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-16 | 0 |
 | Fidelity Investments | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 0 |
-| GE HealthCare | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 2 |
 | GE Vernova | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-01 | 9 |
 | Guidewire | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-16 | 1 |
 | Hewlett Packard Enterprise | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-01 | 3 |
 | HP | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-23 | 2 |
 | Invesco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-01 | 0 |
 | Johnson Controls | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 4 |
-| LSEG | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 0 |
 | Motorola Solutions | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 7 |
 | Northern Trust | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-22 | 0 |
 | Palo Alto Networks | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 0 |
@@ -56,20 +50,25 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Unisys | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 0 |
 | US Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 0 |
 | Wolters Kluwer | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-15 | 0 |
+| Workday | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-24 | 0 |
 | Adobe | phenom | ✅ OK | 2026-12-24 | 1 |
 | AlphaGrep | greenhouse | ✅ OK | 2026-12-24 | 0 |
 | Amazon | custom | ✅ OK | 2026-12-24 | 1 |
 | American Express | oracle_hcm | ✅ OK | 2026-12-24 | 2 |
+| Analog Devices | workday | ✅ OK | 2026-12-24 | 2 |
 | Apple | custom | ✅ OK | 2026-12-24 | 0 |
 | Atlassian | custom | ✅ OK | 2026-12-24 | 0 |
 | Barclays | custom | ✅ OK | 2026-12-24 | 0 |
+| Cadence | workday | ✅ OK | 2026-12-24 | 1 |
 | Capital One | workday | ✅ OK | 2026-12-24 | 0 |
+| Cisco | workday | ✅ OK | 2026-12-24 | 0 |
 | Databricks | greenhouse | ✅ OK | 2026-12-24 | 0 |
 | Goldman Sachs | custom | ✅ OK | 2026-12-24 | 0 |
 | Google | custom | ✅ OK | 2026-12-24 | 3 |
 | Graviton Research Capital | greenhouse | ✅ OK | 2026-12-24 | 0 |
 | Intel | workday | ✅ OK | 2026-12-24 | 0 |
 | Marvell | workday | ✅ OK | 2026-12-24 | 5 |
+| Mastercard | workday | ✅ OK | 2026-12-24 | 0 |
 | Microsoft | eightfold | ✅ OK | 2026-12-24 | 3 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-24 | 0 |
 | Nvidia | workday | ✅ OK | 2026-12-24 | 1 |
@@ -95,7 +94,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | AQR Capital | greenhouse | ✅ OK | 2026-12-24 | 0 |
 | Atlan | ashby | ✅ OK | 2026-12-23 | 0 |
 | Bosch | smartrecruiters | ✅ OK | 2026-12-23 | 0 |
-| Cigna | workday | ✅ OK | 2026-12-24 | 0 |
+| Cigna | workday | ✅ OK | 2026-12-24 | 2 |
 | Citi | eightfold | ✅ OK | 2026-12-23 | 0 |
 | Cockroach Labs | greenhouse | ✅ OK | 2026-12-24 | 0 |
 | Coinbase | greenhouse | ✅ OK | 2026-12-24 | 0 |
@@ -112,6 +111,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Figma | greenhouse | ✅ OK | 2026-12-24 | 0 |
 | Fivetran | greenhouse | ✅ OK | 2026-12-24 | 0 |
 | Freshworks | smartrecruiters | ✅ OK | 2026-12-24 | 0 |
+| GE HealthCare | workday | ✅ OK | 2026-12-24 | 2 |
 | GitLab | greenhouse | ✅ OK | 2026-12-24 | 0 |
 | Glance | greenhouse | ✅ OK | 2026-12-23 | 0 |
 | Grafana Labs | greenhouse | ✅ OK | 2026-12-24 | 0 |
@@ -126,6 +126,7 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Juspay | custom | ✅ OK | 2026-12-24 | 7 |
 | Kong | ashby | ✅ OK | 2026-12-24 | 0 |
 | LaunchDarkly | greenhouse | ✅ OK | 2026-12-24 | 0 |
+| LSEG | workday | ✅ OK | 2026-12-24 | 1 |
 | Meesho | lever | ✅ OK | 2026-12-24 | 0 |
 | Mindtickle | lever | ✅ OK | 2026-12-24 | 0 |
 | Mixpanel | greenhouse | ✅ OK | 2026-12-24 | 0 |
@@ -161,7 +162,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Turing | greenhouse | ✅ OK | 2026-12-24 | 0 |
 | Vercel | greenhouse | ✅ OK | 2026-12-24 | 0 |
 | Waymo | greenhouse | ✅ OK | 2026-12-24 | 0 |
-| Workday | workday | ✅ OK | 2026-12-24 | 0 |
 | WorldQuant | greenhouse | ✅ OK | 2026-12-24 | 0 |
 | Zebra Technologies | workday | ✅ OK | 2026-12-23 | 1 |
 | Zeta | lever | ✅ OK | 2026-12-24 | 0 |
