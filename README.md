@@ -1,6 +1,6 @@
 
 <!-- LISTINGS:START -->
-**144 open internships** across 33 companies · Last updated: 2026-12-25 (IST)
+**142 open internships** across 32 companies · Last updated: 2026-12-25 (IST)
 
 ### Software Engineering (29)
 
@@ -60,11 +60,10 @@
 |---|---|---|---|---|---|---|---|
 | Quadeye<br><sub>Quant</sub> | 2027 Intern - Quant Researcher | Gurgaon | 2027 | — | — | [Apply](https://quadeye.zohorecruit.in/jobs/Careers/12) | 14d |
 
-### Hardware & Silicon (4)
+### Hardware & Silicon (3)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
-| Analog Devices<br><sub>Semiconductor</sub> | Embedded Intern | India, Bangalore, Nova | — | — | — | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Embedded-Intern_R269117) | 6d |
 | Marvell<br><sub>Semiconductor</sub> | Research Intern (PhD), FPGA & Silicon Prototyping<br><sub>🎓 PhD, MS by Research, or MTech by Research program</sub> | Hyderabad | — | — | — | [Apply](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Research-Intern--PhD----FPGA---Silicon-Prototyping_2604254) | 57d |
 | Qualcomm<br><sub>Semiconductor</sub> | Interim Engineering Intern\_2027\_HW<br><sub>🎓 Masters, Bachelors: Electrical Engineering , VLSI , Embedde…</sub> | Bangalore, India; Hyderabad, Telangāna, India | 2027 | — | — | [Apply](https://careers.qualcomm.com/careers/job/446719784824) | 107d |
 | Google<br><sub>Big Tech</sub> | Silicon Engineering Intern, PhD, Summer 2027 | Bengaluru, Karnataka, India; Hyderabad, Telangana, India | Summer 2027 | — | — | [Apply](https://www.google.com/about/careers/applications/jobs/results/109375266236572358) | 109d |
@@ -86,7 +85,7 @@
 | Airbus<br><sub>Industrial</sub> | Intern - Maintenance Engineering & Services<br><sub>🎓 AME / degree level (or equivalent) in Engineering or a rela…</sub> | Bangalore Area | — | — | — | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Intern---Maintenance-Engineering---Services_JR10449517) | 39d |
 | Airbus<br><sub>Industrial</sub> | Internship- Structures | Bangalore Area | 6 months | — | 6 mo | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Bangalore-Area/Internship--Structures_JR10449142) | 50d |
 
-### Other (90)
+### Other (89)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Age |
 |---|---|---|---|---|---|---|---|
@@ -100,7 +99,6 @@
 | LSEG<br><sub>Finance</sub> | Intern, Accounts Receivables<br><sub>🎓 Accounting, Finance, or a related field</sub> | Colombo, Sri Lanka; IND-Bangalore-A, RMZ Infinity | — | — | — | [Apply](https://lseg.wd3.myworkdayjobs.com/Careers/job/Colombo-Sri-Lanka/Intern--Accounts-Receivables_R0125102) | 4d |
 | Microsoft<br><sub>Big Tech</sub> | AV Producer INTERN | India, Multiple Locations, Multiple Locations | — | — | — | [Apply](https://apply.careers.microsoft.com/careers/job/1970393557114754) | 4d |
 | Paytm<br><sub>Fintech</sub> | Intern - Business Growth(Broking) - Paytm Money | Mumbai, Maharashtra; Bangalore, Karnataka | — | — | — | [Apply](https://jobs.lever.co/paytm/e3c540e6-83f6-442e-a8ad-4943d0e49aba) | 7d |
-| Analog Devices<br><sub>Semiconductor</sub> | Design Evaluation Intern | India, Bangalore, Nova | — | — | — | [Apply](https://analogdevices.wd1.myworkdayjobs.com/External/job/India-Bangalore-Nova/Design-Evaluation-Intern_R269128) | 9d |
 | Motorola Solutions<br><sub>Big Tech</sub> | Industrial Design Intern | Bangalore, India | — | — | — | [Apply](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Industrial-Design-Intern_R71591) | 9d |
 | American Express<br><sub>Fintech</sub> | Apprentice | Gurugram, HR, India | — | — | — | [Apply](https://careers.americanexpress.com/en/sites/CX_1/job/26017162) | 12d |
 | Baxter<br><sub>Industrial</sub> | Apprentice Trainee | Bangalore, Karnataka | — | — | — | [Apply](https://baxter.wd1.myworkdayjobs.com/baxter/job/Bangalore-Karnataka/Apprentice-Trainee_JR-214634) | 17d |
