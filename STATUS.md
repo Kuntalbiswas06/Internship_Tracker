@@ -2,13 +2,14 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 113 OK · 3 failing · 46 blocked by site protection · 12 not tracked · Last updated: 2026-12-26 (IST)
+**162 companies tracked** · 112 OK · 4 failing · 46 blocked by site protection · 12 not tracked · Last updated: 2026-12-26 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 37 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| JPMorgan Chase | oracle_hcm | ⚠️ failing for 8 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-24 | 0 |
-| Coursera | greenhouse | ⚠️ failing for 10 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-23 | 0 |
+| AMD | custom | ⚠️ failing for 38 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| JPMorgan Chase | oracle_hcm | ⚠️ failing for 9 runs: FetchError: HTTP 302 from jpmc.fa.oraclecloud.com | 2026-12-24 | 0 |
+| Coursera | greenhouse | ⚠️ failing for 11 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-23 | 0 |
+| Nokia | oracle_hcm | ⚠️ failing for 1 run: FetchError: HTTP 503 from fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com | 2026-12-26 | 0 |
 | Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-25 | 0 |
 | Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-20 | 0 |
 | BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-23 | 0 |
@@ -130,7 +131,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | MongoDB | greenhouse | ✅ OK | 2026-12-26 | 0 |
 | Navan | greenhouse | ✅ OK | 2026-12-26 | 0 |
 | New Relic | greenhouse | ✅ OK | 2026-12-26 | 0 |
-| Nokia | oracle_hcm | ✅ OK | 2026-12-26 | 0 |
 | Northern Trust | workday | ✅ OK | 2026-12-25 | 0 |
 | Notion | ashby | ✅ OK | 2026-12-26 | 0 |
 | Observe.AI | greenhouse | ✅ OK | 2026-12-26 | 0 |
