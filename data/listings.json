@@ -866,7 +866,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556917519",
     "is_remote": false,
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-26",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -896,7 +896,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556978896",
     "is_remote": false,
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-26",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -978,7 +978,7 @@
     "first_seen": "2026-12-10T20:20:33.961173Z",
     "id": "eightfold:microsoft:1970393557114754",
     "is_remote": false,
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-26",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -1108,7 +1108,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:qualcomm:446719784824",
     "is_remote": false,
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-26",
     "locations": [
       "Bangalore, India",
       "Hyderabad, Telangāna, India"
@@ -1139,7 +1139,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:qualcomm:446719785836",
     "is_remote": false,
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-26",
     "locations": [
       "Hyderabad, Telangāna, India"
     ],
@@ -6146,7 +6146,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-26T13:26:52.305849Z",
     "company": "HP",
     "company_slug": "hp",
     "date_posted": "2026-12-17",
@@ -6170,10 +6170,10 @@
       "Pune, Maharashtra, India",
       "Gurugram, Haryana, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "College Intern - Technical",
     "url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/College-Intern---Technical_3169164-1"
   },
@@ -6188,7 +6188,7 @@
     "first_seen": "2026-12-23T15:08:39.891004Z",
     "id": "workday:hp:UNI4993-1",
     "is_remote": false,
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
@@ -7150,7 +7150,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "workday:nvidia:JR2024423",
     "is_remote": false,
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "locations": [
       "India, Bengaluru"
     ],
@@ -9740,7 +9740,7 @@
     "first_seen": "2026-12-23T20:46:19.480624Z",
     "id": "workday:zebra-technologies:JR104436",
     "is_remote": false,
-    "last_seen": "2026-12-25",
+    "last_seen": "2026-12-26",
     "locations": [
       "Bengaluru, India"
     ],
