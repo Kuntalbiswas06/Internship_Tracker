@@ -3005,7 +3005,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-27T07:43:33.787071Z",
     "company": "Baxter",
     "company_slug": "baxter",
     "date_posted": null,
@@ -3018,10 +3018,10 @@
     "locations": [
       "Bangalore, Karnataka"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Apprentice Trainee",
     "url": "https://baxter.wd1.myworkdayjobs.com/baxter/job/Bangalore-Karnataka/Apprentice-Trainee_JR-214634"
   },
@@ -6188,7 +6188,7 @@
     "first_seen": "2026-12-23T15:08:39.891004Z",
     "id": "workday:hp:UNI4993-1",
     "is_remote": false,
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "locations": [
       "Bengaluru, Karnataka, India"
     ],
@@ -7225,7 +7225,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-27T07:43:33.787071Z",
     "company": "Philips",
     "company_slug": "philips",
     "date_posted": null,
@@ -7246,10 +7246,10 @@
     "locations": [
       "Pune"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Intern - HIC - Pune (Only for Selected Students - Others PLZ DO NOT APPLY)",
     "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Pune/Intern---HIC---Pune_583018"
   },
@@ -7358,7 +7358,7 @@
     "locations": [
       "Chennai (ex Madras)"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -7432,7 +7432,7 @@
     "locations": [
       "Bangalore"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -9101,6 +9101,52 @@
     "url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Clinical-Intern_R578290"
   },
   {
+    "category": "swe",
+    "closed_at": null,
+    "company": "Target",
+    "company_slug": "target",
+    "date_posted": "2026-12-07",
+    "enrichment": null,
+    "external_id": "R0000483032-1",
+    "first_seen": "2026-12-27T07:43:33.787071Z",
+    "id": "workday:target:R0000483032-1",
+    "is_remote": false,
+    "last_seen": "2026-12-27",
+    "locations": [
+      "L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065",
+      "Bangalore,India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "Apprentice - Technology",
+    "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Apprentice---Technology_R0000483032-1"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "Target",
+    "company_slug": "target",
+    "date_posted": "2026-12-07",
+    "enrichment": null,
+    "external_id": "R0000483035",
+    "first_seen": "2026-12-27T07:43:33.787071Z",
+    "id": "workday:target:R0000483035",
+    "is_remote": false,
+    "last_seen": "2026-12-27",
+    "locations": [
+      "L4, Manyata Embassy Business Park, Racenahali & Nagawara Villages. Outer Ring Rd, Bangalore 540065",
+      "Bangalore,India"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "Apprentice - Retail Ops",
+    "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/L4-Manyata-Embassy-Business-Park-Racenahali--Nagawara-Villages-Outer-Ring-Rd-Bangalore-540065/Apprentice---Retail-Ops_R0000483035"
+  },
+  {
     "category": "other",
     "closed_at": "2026-11-27T00:04:59.963057Z",
     "company": "TransUnion",
@@ -9731,7 +9777,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-27T07:43:33.787071Z",
     "company": "Zebra Technologies",
     "company_slug": "zebra-technologies",
     "date_posted": null,
@@ -9744,10 +9790,10 @@
     "locations": [
       "Bengaluru, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Intern",
     "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Bengaluru-India/Intern_JR104436"
   }
