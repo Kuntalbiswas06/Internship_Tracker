@@ -642,7 +642,7 @@
     "first_seen": "2026-11-04T20:51:05.533083Z",
     "id": "eightfold:eaton:687239705382",
     "is_remote": false,
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "locations": [
       "Pune, Maharashtra, IND, 411014"
     ],
@@ -5654,7 +5654,7 @@
   },
   {
     "category": "data_ml",
-    "closed_at": null,
+    "closed_at": "2026-12-27T14:51:35.347995Z",
     "company": "GE HealthCare",
     "company_slug": "ge-healthcare",
     "date_posted": null,
@@ -5675,10 +5675,10 @@
     "locations": [
       "IND19-01-Bengaluru-EPIP 122 (Phase II)"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Research Intern - AI",
     "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Research-Intern---AI_R4043882-1"
   },
@@ -5894,7 +5894,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-27T14:51:35.347995Z",
     "company": "GE HealthCare",
     "company_slug": "ge-healthcare",
     "date_posted": null,
@@ -5907,10 +5907,10 @@
     "locations": [
       "IND19-01-Bengaluru-EPIP 122 (Phase II)"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Intern",
     "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/IND19-01-Bengaluru-EPIP-122-Phase-II/Intern_R4049904-2"
   },
@@ -6979,7 +6979,7 @@
   },
   {
     "category": "data_ml",
-    "closed_at": null,
+    "closed_at": "2026-12-27T14:51:35.347995Z",
     "company": "Motorola Solutions",
     "company_slug": "motorola-solutions",
     "date_posted": null,
@@ -6992,10 +6992,10 @@
     "locations": [
       "Bangalore offsite, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "GenAI & Machine Learning Intern",
     "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/GenAI---Machine-Learning-Intern_R69256"
   },
@@ -7045,7 +7045,7 @@
   },
   {
     "category": "swe",
-    "closed_at": null,
+    "closed_at": "2026-12-27T14:51:35.347995Z",
     "company": "Motorola Solutions",
     "company_slug": "motorola-solutions",
     "date_posted": null,
@@ -7058,10 +7058,10 @@
     "locations": [
       "Bangalore offsite, India"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Sales Cloud Intern",
     "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Sales-Cloud-Intern_R69626"
   },
@@ -7098,7 +7098,7 @@
     "first_seen": "2026-12-16T03:54:41.578441Z",
     "id": "workday:motorola-solutions:R71591",
     "is_remote": false,
-    "last_seen": "2026-12-24",
+    "last_seen": "2026-12-27",
     "locations": [
       "Bangalore, India"
     ],
@@ -7124,7 +7124,7 @@
     "locations": [
       "Bangalore, India (ZIN114)"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
