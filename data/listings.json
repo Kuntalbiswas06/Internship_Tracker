@@ -1941,7 +1941,7 @@
     "locations": [
       "Gurugram, HR, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "oracle_hcm",
     "status": "open",
@@ -3027,7 +3027,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2026-12-27T22:57:49.214226Z",
     "company": "Cadence",
     "company_slug": "cadence",
     "date_posted": null,
@@ -3040,10 +3040,10 @@
     "locations": [
       "BANGALORE"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Intern-CST",
     "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/BANGALORE/Intern-CST_R56629"
   },
@@ -7111,7 +7111,7 @@
   },
   {
     "category": "data_ml",
-    "closed_at": null,
+    "closed_at": "2026-12-27T22:57:49.214226Z",
     "company": "Motorola Solutions",
     "company_slug": "motorola-solutions",
     "date_posted": null,
@@ -7124,10 +7124,10 @@
     "locations": [
       "Bangalore, India (ZIN114)"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "AI Native Experience Design Intern",
     "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India-ZIN114/AI-Native-Experience-Design-Intern_R71679"
   },
