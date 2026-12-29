@@ -7194,7 +7194,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "workday:nvidia:JR2024423",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-29",
     "locations": [
       "India, Bengaluru"
     ],
@@ -7531,7 +7531,7 @@
     "locations": [
       "India - Bangalore"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
