@@ -664,7 +664,7 @@
     "first_seen": "2026-11-04T20:51:05.533083Z",
     "id": "eightfold:eaton:687239705382",
     "is_remote": false,
-    "last_seen": "2026-12-29",
+    "last_seen": "2026-12-30",
     "locations": [
       "Pune, Maharashtra, IND, 411014"
     ],
@@ -1059,7 +1059,7 @@
     "locations": [
       "Chennai, Tamil Nadu, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "eightfold",
     "status": "open",
