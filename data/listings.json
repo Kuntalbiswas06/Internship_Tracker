@@ -888,7 +888,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556917519",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-30",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -918,7 +918,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556978896",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-30",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -1000,7 +1000,7 @@
     "first_seen": "2026-12-10T20:20:33.961173Z",
     "id": "eightfold:microsoft:1970393557114754",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-30",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -1059,7 +1059,7 @@
     "locations": [
       "Chennai, Tamil Nadu, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "eightfold",
     "status": "open",
@@ -1130,7 +1130,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:qualcomm:446719784824",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-30",
     "locations": [
       "Bangalore, India",
       "Hyderabad, Telangāna, India"
@@ -1161,7 +1161,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:qualcomm:446719785836",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-30",
     "locations": [
       "Hyderabad, Telangāna, India"
     ],
