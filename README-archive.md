@@ -2,10 +2,11 @@
 
 Listings that are no longer on the company's career page. [Back to the open internships](README.md).
 
-**239 closed** · Last updated: 2026-12-30 (IST)
+**240 closed** · Last updated: 2026-12-30 (IST)
 
 | Company | Role | Location | Term | Batch | Duration | Apply | Posted | Closed |
 |---|---|---|---|---|---|---|---|---|
+| Salesforce<br><sub>Big Tech</sub> | Summer 2027 Intern- Technical Support | India - Bangalore | Summer 2027 | — | — | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern--Technical-Support_JR369932) | 2026-12-22 | 2026-12-30 |
 | American Express<br><sub>Fintech</sub> | Apprentice | Gurugram, HR, India | — | — | — | [Apply](https://careers.americanexpress.com/en/sites/CX_1/job/26017162) | 2026-12-13 | 2026-12-28 |
 | Philips<br><sub>Industrial</sub> | Apprentice - Product Configuration Management | Chennai (ex Madras) | — | — | — | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Chennai-ex-Madras/Apprentice---Product-Configuration-Management_593810) | 2026-12-22 | 2026-12-28 |
 | Philips<br><sub>Industrial</sub> | Apprentice Software Intern | Bangalore | — | — | — | [Apply](https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Apprentice-Software-Intern_597896) | 2026-12-22 | 2026-12-28 |
