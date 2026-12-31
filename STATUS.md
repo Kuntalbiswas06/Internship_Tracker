@@ -2,12 +2,12 @@
 
 Live health of every company the tracker watches, refreshed on each run. [Back to the open internships](README.md).
 
-**162 companies tracked** · 111 OK · 2 failing · 49 blocked by site protection · 12 not tracked · Last updated: 2026-12-31 (IST)
+**162 companies tracked** · 112 OK · 2 failing · 48 blocked by site protection · 12 not tracked · Last updated: 2026-12-31 (IST)
 
 | Company | Platform | Status | Last success | Open internships |
 |---|---|---|---|---|
-| AMD | custom | ⚠️ failing for 57 runs: ConnectTimeout: | 2026-12-17 | 0 |
-| Coursera | greenhouse | ⚠️ failing for 30 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-23 | 0 |
+| AMD | custom | ⚠️ failing for 58 runs: ConnectTimeout: | 2026-12-17 | 0 |
+| Coursera | greenhouse | ⚠️ failing for 31 runs: FetchError: HTTP 404 from boards-api.greenhouse.io | 2026-12-23 | 0 |
 | Analog Devices | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
 | Applied Materials | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-28 | 0 |
 | BlackRock | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-29 | 0 |
@@ -15,7 +15,6 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Cisco | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | Deutsche Bank | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-21 | 0 |
 | Micron | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-01 | 0 |
-| Nvidia | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 1 |
 | Rippling | custom | 🛡️ blocked by the site's bot protection, will retry | 2026-12-17 | 0 |
 | Visa | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-30 | 0 |
 | Wells Fargo | workday | 🛡️ blocked by the site's bot protection, will retry | 2026-12-27 | 0 |
@@ -76,8 +75,9 @@ Live health of every company the tracker watches, refreshed on each run. [Back t
 | Mastercard | workday | ✅ OK | 2026-12-31 | 0 |
 | Microsoft | eightfold | ✅ OK | 2026-12-31 | 3 |
 | Morgan Stanley | eightfold | ✅ OK | 2026-12-31 | 0 |
+| Nvidia | workday | ✅ OK | 2026-12-31 | 1 |
 | Oracle | oracle_hcm | ✅ OK | 2026-12-31 | 0 |
-| PayPal | eightfold | 🔍 verifying a drop in postings | 2026-12-30 | 2 |
+| PayPal | eightfold | ✅ OK | 2026-12-31 | 2 |
 | Quadeye | custom | ✅ OK | 2026-12-31 | 2 |
 | Qualcomm | eightfold | ✅ OK | 2026-12-31 | 2 |
 | Rubrik | greenhouse | ✅ OK | 2026-12-31 | 3 |

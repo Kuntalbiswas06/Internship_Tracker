@@ -1081,7 +1081,7 @@
     "locations": [
       "Bangalore, Karnataka, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "eightfold",
     "status": "open",
@@ -1104,7 +1104,7 @@
       "Bangalore, Karnataka, India",
       "Chennai, Tamil Nadu, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "eightfold",
     "status": "open",
@@ -2258,7 +2258,7 @@
     "locations": [
       "Gurugram, HARYANA, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "smartrecruiters",
     "status": "open",
@@ -7194,7 +7194,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "workday:nvidia:JR2024423",
     "is_remote": false,
-    "last_seen": "2026-12-30",
+    "last_seen": "2026-12-31",
     "locations": [
       "India, Bengaluru"
     ],
