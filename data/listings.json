@@ -1081,7 +1081,7 @@
     "locations": [
       "Bangalore, Karnataka, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "eightfold",
     "status": "open",
@@ -1104,7 +1104,7 @@
       "Bangalore, Karnataka, India",
       "Chennai, Tamil Nadu, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "eightfold",
     "status": "open",
@@ -1165,7 +1165,7 @@
     "locations": [
       "Hyderabad, Telangāna, India"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": true,
     "source": "eightfold",
     "status": "open",
@@ -2258,7 +2258,7 @@
     "locations": [
       "Gurugram, HARYANA, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "smartrecruiters",
     "status": "open",
