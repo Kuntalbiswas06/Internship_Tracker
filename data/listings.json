@@ -888,7 +888,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556917519",
     "is_remote": false,
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -918,7 +918,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:microsoft:1970393556978896",
     "is_remote": false,
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -1000,7 +1000,7 @@
     "first_seen": "2026-12-10T20:20:33.961173Z",
     "id": "eightfold:microsoft:1970393557114754",
     "is_remote": false,
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "locations": [
       "India, Multiple Locations, Multiple Locations"
     ],
@@ -1130,7 +1130,7 @@
     "first_seen": "2026-10-28T14:56:24.864120Z",
     "id": "eightfold:qualcomm:446719784824",
     "is_remote": false,
-    "last_seen": "2026-12-31",
+    "last_seen": "2027-01-01",
     "locations": [
       "Bangalore, India",
       "Hyderabad, Telangāna, India"
@@ -1165,7 +1165,7 @@
     "locations": [
       "Hyderabad, Telangāna, India"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": true,
     "source": "eightfold",
     "status": "open",
@@ -7661,7 +7661,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2027-01-01T11:28:36.598905Z",
     "company": "S&P Global",
     "company_slug": "sp-global",
     "date_posted": null,
@@ -7674,16 +7674,16 @@
     "locations": [
       "Mumbai, Maharastra"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Index Management - Summer Intern",
     "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Mumbai-Maharastra/Index-Management---Summer-Intern_332665-1"
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2027-01-01T11:28:36.598905Z",
     "company": "S&P Global",
     "company_slug": "sp-global",
     "date_posted": null,
@@ -7696,10 +7696,10 @@
     "locations": [
       "Mumbai, Maharastra"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Index Design Intern",
     "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Mumbai-Maharastra/Index-Design-Intern_332682-1"
   },
@@ -7752,7 +7752,7 @@
     "first_seen": "2026-11-17T18:40:47.574810Z",
     "id": "workday:sp-global:332883-1",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2027-01-01",
     "locations": [
       "Ahmedabad, Gujarat"
     ],
@@ -7765,7 +7765,7 @@
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2027-01-01T11:28:36.598905Z",
     "company": "S&P Global",
     "company_slug": "sp-global",
     "date_posted": null,
@@ -7786,16 +7786,16 @@
     "locations": [
       "Gurugram, Haryana"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": true,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Apprentice, Client Support",
     "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Gurugram-Haryana/Apprentice--Client-Support_332888-1"
   },
   {
     "category": "other",
-    "closed_at": null,
+    "closed_at": "2027-01-01T11:28:36.598905Z",
     "company": "S&P Global",
     "company_slug": "sp-global",
     "date_posted": null,
@@ -7808,10 +7808,10 @@
     "locations": [
       "Ahmedabad, Gujarat"
     ],
-    "missed_runs": 2,
+    "missed_runs": 3,
     "notified": false,
     "source": "workday",
-    "status": "open",
+    "status": "closed",
     "title": "Apprentice, Capital Markets Client Support",
     "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Ahmedabad-Gujarat/Apprentice--Capital-Markets-Client-Support_333054-1"
   },
@@ -7831,7 +7831,7 @@
       "Gurugram, Haryana",
       "IN - AHMEDABAD"
     ],
-    "missed_runs": 1,
+    "missed_runs": 2,
     "notified": false,
     "source": "workday",
     "status": "open",
@@ -7845,11 +7845,33 @@
     "company_slug": "sp-global",
     "date_posted": null,
     "enrichment": null,
+    "external_id": "333698-2",
+    "first_seen": "2027-01-01T11:28:36.598905Z",
+    "id": "workday:sp-global:333698-2",
+    "is_remote": false,
+    "last_seen": "2027-01-01",
+    "locations": [
+      "Gurugram, Haryana"
+    ],
+    "missed_runs": 0,
+    "notified": false,
+    "source": "workday",
+    "status": "open",
+    "title": "Apprentice",
+    "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Gurugram-Haryana/Apprentice_333698-2"
+  },
+  {
+    "category": "other",
+    "closed_at": null,
+    "company": "S&P Global",
+    "company_slug": "sp-global",
+    "date_posted": null,
+    "enrichment": null,
     "external_id": "333898-2",
     "first_seen": "2026-12-25T14:41:39.500895Z",
     "id": "workday:sp-global:333898-2",
     "is_remote": false,
-    "last_seen": "2026-12-28",
+    "last_seen": "2027-01-01",
     "locations": [
       "Ahmedabad, Gujarat"
     ],
@@ -7875,7 +7897,7 @@
     "locations": [
       "Hyderabad, Telangana"
     ],
-    "missed_runs": 0,
+    "missed_runs": 1,
     "notified": false,
     "source": "workday",
     "status": "open",
